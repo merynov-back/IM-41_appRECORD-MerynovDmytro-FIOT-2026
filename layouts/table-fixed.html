@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Фіксована таблична верстка</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+    table { width: 960px; margin: 0 auto; border-collapse: collapse; }
+    td { padding: 15px; vertical-align: top; }
+    .head, .foot { background: #1565c0; color: #fff; height: 60px; }
+    .side { background: #ffc107; width: 200px; height: 400px; }
+    .main { background: #fff; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <table>
+    <tr><td class="head" colspan="3">1. Шапка</td></tr>
+    <tr>
+      <td class="side">5. Ліва колонка</td>
+      <td class="main">4. Основний контент</td>
+      <td class="side">2. Права колонка</td>
+    </tr>
+    <tr><td class="foot" colspan="3">3. Підвал</td></tr>
+  </table>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Гумова блокова верстка</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; }
+    .page { width: 100%; }
+    .header, .footer { background: #ffc107; padding: 15px; height: 40px; }
+    .header .search { display: inline-block; width: 200px; height: 20px; background: #fff; border: 1px solid #333; }
+    .left { float: left; width: 20%; height: 420px; background: #1565c0; color: #fff; padding: 15px; box-sizing: border-box; }
+    .content { margin-left: 20%; padding: 15px; }
+    .banner { background: #ef5350; height: 30px; margin-bottom: 15px; }
+    .center { float: left; width: 63%; height: 330px; border: 1px solid #ccc; padding: 10px; box-sizing: border-box; }
+    .right { float: right; width: 33%; height: 330px; background: #1565c0; color: #fff; padding: 10px; box-sizing: border-box; }
+    .footer { clear: both; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="header"><span class="search"></span> 1. Шапка</div>
+    <div class="left">2. Меню</div>
+    <div class="content">
+      <div class="banner"></div>
+      <div class="center">3. Контент</div>
+      <div class="right">4. Бокова панель</div>
+    </div>
+    <div class="footer">5. Підвал</div>
+  </div>
+</body>
+</html>

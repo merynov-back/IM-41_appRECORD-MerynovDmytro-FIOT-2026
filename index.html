@@ -1,0 +1,2892 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Звіти з лабораторних робіт - Меринов Дмитро ІМ-41</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top__text">
+      <h1>Звіти з лабораторних робіт<br>з дисципліни "WEB-орієнтовані технології. Frontend розробки"</h1>
+      <p>Виконавець: студент групи ІМ-41 Меринов Дмитро</p>
+    </div>
+    <div class="photo"><img src="img/photo.jpg" alt="Фото студента" onerror="this.parentNode.textContent='ФОТО'"></div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab active" data-lab="1">Лабораторна<br>робота №1</button><button class="tab" data-lab="2">Лабораторна<br>робота №2</button><button class="tab" data-lab="3">Лабораторна<br>робота №3</button><button class="tab" data-lab="4">Лабораторна<br>робота №4</button><button class="tab" data-lab="5">Лабораторна<br>робота №5</button><button class="tab" data-lab="6" disabled>Лабораторна<br>робота №6</button><button class="tab" data-lab="7" disabled>Лабораторна<br>робота №7</button><button class="tab" data-lab="8" disabled>Лабораторна<br>робота №8</button><button class="tab" data-lab="9" disabled>Лабораторна<br>робота №9</button>
+  </nav>
+
+  <main>
+    <section class="lab show" id="lab1"><nav class="side"><button class="side-btn active" data-target="l1s0">Тема, мета, місце розташування</button><button class="side-btn" data-target="l1s1">Опис предметного середовища. Опис бізнес-логіки</button><button class="side-btn" data-target="l1s2">Структура документа</button><button class="side-btn" data-target="l1s3">HTML-код таблиці</button><button class="side-btn" data-target="l1s4">HTML-код зображення</button><button class="side-btn" data-target="l1s5">HTML-код списків</button><button class="side-btn" data-target="l1s6">HTML-код форми</button><button class="side-btn" data-target="l1s7">Головна сторінка WEB-застосунку</button><button class="side-btn" data-target="l1s8">Код головної сторінки WEB-застосунку</button><button class="side-btn" data-target="l1s9">Висновки</button></nav><div class="content"><article class="part show" id="l1s0"><h2>Тема, мета, місце розташування</h2><h3>Тема</h3><p>Теги та атрибути HTML-документа. Структурна розмітка. Git, GitHub. Робота з репозиторіями. Опис логіки власного WEB-застосунку.</p><h3>Мета</h3><p>Придбати практичні навички роботи з GitHub, репозиторіями, HTML-документом, таблицями, зображеннями, посиланнями, списками, формами. Створити шаблон звітного HTML-документа.</p><h3>Місце розташування</h3><ul class='links'><li>Репозиторій власного WEB-застосунку: <a href="https://github.com/merynov-back/IM-41_appWEB-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_appWEB-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка WEB-застосунку: <a href="https://merynov-back.github.io/IM-41_appWEB-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_appWEB-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій звітного HTML-документа: <a href="https://github.com/merynov-back/IM-41_appRECORD-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_appRECORD-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка звітного документа: <a href="https://merynov-back.github.io/IM-41_appRECORD-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_appRECORD-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій самостійних робіт: <a href="https://github.com/merynov-back/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка самостійних робіт: <a href="https://merynov-back.github.io/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026/</a></li></ul></article><article class="part" id="l1s1"><h2>Опис предметного середовища. Опис бізнес-логіки</h2><h3>Опис предметної галузі</h3>
+      <p>Предметна галузь - роздрібний продаж книжок через інтернет. Веб-застосунок "Сторінка" це онлайн-книгарня невеликого магазину, яка дозволяє переглядати каталог, шукати книжки за жанром та автором, оформлювати замовлення з доставкою.</p>
+      <p>Користувачі застосунку: покупці (гості та зареєстровані) і адміністратор магазину, який веде каталог та обробляє замовлення.</p>
+
+      <h3>Функціонал</h3>
+      <ul>
+        <li>перегляд каталогу книжок з обкладинками, цінами та описом;</li>
+        <li>фільтр за жанром і пошук за назвою чи автором;</li>
+        <li>кошик з підрахунком суми;</li>
+        <li>оформлення замовлення та вибір способу доставки;</li>
+        <li>реєстрація і вхід користувача;</li>
+        <li>історія замовлень в особистому кабінеті;</li>
+        <li>для адміністратора: додавання, редагування та видалення книжок.</li>
+      </ul>
+
+      <h3>Бізнес-логіка (сценарій)</h3>
+      <ol>
+        <li>Покупець відкриває головну сторінку і бачить новинки.</li>
+        <li>Переходить у каталог, обирає жанр або вводить назву в пошук.</li>
+        <li>Відкриває картку книжки і натискає "У кошик".</li>
+        <li>Система перевіряє наявність книжки на складі і додає її в кошик.</li>
+        <li>Покупець переходить до оформлення, вказує ім'я, телефон, спосіб доставки.</li>
+        <li>Якщо сума більше 1000 грн, доставка рахується як безкоштовна.</li>
+        <li>Замовлення зберігається зі статусом "Нове", покупцю показується номер замовлення.</li>
+        <li>Адміністратор бачить нове замовлення, підтверджує його і змінює статус на "Відправлено".</li>
+      </ol>
+
+      <h3>Функціональні вимоги</h3>
+      <table class="price-table">
+        <tr><th>№</th><th>Вимога</th></tr>
+        <tr><td>1</td><td>Відображення списку книжок з пагінацією</td></tr>
+        <tr><td>2</td><td>Пошук та фільтрація за жанром, автором, ціною</td></tr>
+        <tr><td>3</td><td>Додавання та видалення товарів з кошика</td></tr>
+        <tr><td>4</td><td>Валідація форми замовлення і форми входу</td></tr>
+        <tr><td>5</td><td>Керування каталогом для адміністратора</td></tr>
+      </table></table><h3>Нефункціональні вимоги</h3>
+      <ul>
+        <li>адаптивність: коректне відображення на телефоні, планшеті та ПК;</li>
+        <li>завантаження сторінки не довше 2 секунд;</li>
+        <li>підтримка останніх версій Chrome, Firefox, Safari;</li>
+        <li>зрозумілий інтерфейс українською мовою;</li>
+        <li>захист персональних даних покупців.</li>
+      </ul></article><article class="part" id="l1s2"><h2>Структура документа</h2><p>Головна сторінка складається з шапки (header) з логотипом і меню, основної частини (main) з секціями каталогу, умов доставки і форми замовлення, та підвалу (footer). Окремо є сторінка about.html з описом предметної галузі.</p><p class="code-title">Скорочена структура index.html</p><pre><code>&lt;header class=&quot;header&quot;&gt;...логотип, меню...&lt;/header&gt;
+&lt;main&gt;
+  &lt;section class=&quot;hero&quot;&gt;...&lt;/section&gt;
+  &lt;section id=&quot;catalog&quot;&gt;...картки книжок...&lt;/section&gt;
+  &lt;section id=&quot;prices&quot;&gt;...таблиця, списки...&lt;/section&gt;
+  &lt;section id=&quot;order&quot;&gt;...форма...&lt;/section&gt;
+&lt;/main&gt;
+&lt;footer class=&quot;footer&quot;&gt;...&lt;/footer&gt;</code></pre></article><article class="part" id="l1s3"><h2>HTML-код таблиці</h2><p class="code-title">index.html</p><pre><code>&lt;table class=&quot;price-table&quot;&gt;
+          &lt;caption&gt;Вартість доставки залежно від способу&lt;/caption&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;Спосіб&lt;/th&gt;
+              &lt;th&gt;Термін&lt;/th&gt;
+              &lt;th&gt;Ціна&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Нова пошта (відділення)&lt;/td&gt;
+              &lt;td&gt;1-2 дні&lt;/td&gt;
+              &lt;td&gt;70 грн&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Кур&#x27;єр по Києву&lt;/td&gt;
+              &lt;td&gt;в день замовлення&lt;/td&gt;
+              &lt;td&gt;100 грн&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Самовивіз з магазину&lt;/td&gt;
+              &lt;td&gt;одразу&lt;/td&gt;
+              &lt;td&gt;безкоштовно&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+          &lt;tfoot&gt;
+            &lt;tr&gt;
+              &lt;td colspan=&quot;3&quot;&gt;Від 1000 грн доставка безкоштовна&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tfoot&gt;
+        &lt;/table&gt;</code></pre><figure><img src="img/part-table.png" alt="Таблиця у браузері"><figcaption>Таблиця у браузері</figcaption></figure><h3>Теорія</h3><ul><li><b>&lt;table&gt;</b> створює таблицю;</li><li><b>&lt;caption&gt;</b> підпис таблиці;</li><li><b>&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;</b> групують рядки заголовка, тіла і підсумку;</li><li><b>&lt;tr&gt;</b> рядок, <b>&lt;th&gt;</b> комірка заголовка, <b>&lt;td&gt;</b> звичайна комірка;</li><li>атрибути <b>colspan</b> і <b>rowspan</b> об'єднують комірки по горизонталі та вертикалі.</li></ul></article><article class="part" id="l1s4"><h2>HTML-код зображення</h2><p class="code-title">index.html</p><pre><code>&lt;img src=&quot;img/book1.svg&quot; alt=&quot;Обкладинка Кобзар&quot; title=&quot;Кобзар&quot; width=&quot;200&quot; height=&quot;280&quot;&gt;</code></pre><figure><img src="img/part-images.png" alt="Зображення у браузері"><figcaption>Зображення у браузері</figcaption></figure><h3>Теорія</h3><ul><li><b>src</b> шлях до файлу зображення;</li><li><b>alt</b> альтернативний текст, якщо картинка не завантажилась (також для читачів екрану);</li><li><b>title</b> підказка при наведенні;</li><li><b>width, height</b> розміри, щоб сторінка не стрибала при завантаженні.</li></ul></article><article class="part" id="l1s5"><h2>HTML-код списків</h2><p class="code-title">index.html</p><pre><code>&lt;div class=&quot;lists&quot;&gt;
+          &lt;div&gt;
+            &lt;h3&gt;Як зробити замовлення&lt;/h3&gt;
+            &lt;ol&gt;
+              &lt;li&gt;Оберіть книжку в каталозі&lt;/li&gt;
+              &lt;li&gt;Додайте її в кошик&lt;/li&gt;
+              &lt;li&gt;Заповніть форму замовлення&lt;/li&gt;
+              &lt;li&gt;Оплатіть при отриманні&lt;/li&gt;
+            &lt;/ol&gt;
+          &lt;/div&gt;
+          &lt;div&gt;
+            &lt;h3&gt;Жанри&lt;/h3&gt;
+            &lt;ul class=&quot;genres&quot;&gt;
+              &lt;li&gt;Художня література
+                &lt;ul&gt;
+                  &lt;li&gt;Українська класика&lt;/li&gt;
+                  &lt;li&gt;Зарубіжна проза&lt;/li&gt;
+                &lt;/ul&gt;
+              &lt;/li&gt;
+              &lt;li&gt;Нон-фікшн
+                &lt;ul&gt;
+                  &lt;li&gt;Програмування&lt;/li&gt;
+                  &lt;li&gt;Історія&lt;/li&gt;
+                &lt;/ul&gt;
+              &lt;/li&gt;
+              &lt;li&gt;Дитячі книжки&lt;/li&gt;
+            &lt;/ul&gt;
+          &lt;/div&gt;</code></pre><figure><img src="img/part-lists.png" alt="Списки у браузері"><figcaption>Списки у браузері</figcaption></figure><h3>Теорія</h3><ul><li><b>&lt;ol&gt;</b> нумерований список, атрибути <b>type</b>, <b>start</b>, <b>reversed</b>;</li><li><b>&lt;ul&gt;</b> маркований список;</li><li><b>&lt;li&gt;</b> елемент списку;</li><li>списки можна вкладати один в одного, так виходить багаторівневий список.</li></ul></article><article class="part" id="l1s6"><h2>HTML-код форми</h2><p class="code-title">index.html</p><pre><code>&lt;form class=&quot;form&quot; id=&quot;orderForm&quot;&gt;
+          &lt;label for=&quot;name&quot;&gt;Ім&#x27;я&lt;/label&gt;
+          &lt;input type=&quot;text&quot; id=&quot;name&quot; name=&quot;name&quot; placeholder=&quot;Ваше ім&#x27;я&quot; required&gt;
+
+          &lt;label for=&quot;phone&quot;&gt;Телефон&lt;/label&gt;
+          &lt;input type=&quot;tel&quot; id=&quot;phone&quot; name=&quot;phone&quot; placeholder=&quot;+380...&quot; required&gt;
+
+          &lt;label for=&quot;book&quot;&gt;Книжка&lt;/label&gt;
+          &lt;select id=&quot;book&quot; name=&quot;book&quot;&gt;
+            &lt;option&gt;Кобзар&lt;/option&gt;
+            &lt;option&gt;Тіні забутих предків&lt;/option&gt;
+            &lt;option&gt;Чистий код&lt;/option&gt;
+            &lt;option&gt;Маленький принц&lt;/option&gt;
+          &lt;/select&gt;
+
+          &lt;label for=&quot;comment&quot;&gt;Коментар&lt;/label&gt;
+          &lt;textarea id=&quot;comment&quot; name=&quot;comment&quot; rows=&quot;3&quot;&gt;&lt;/textarea&gt;
+
+          &lt;label class=&quot;form__check&quot;&gt;&lt;input type=&quot;checkbox&quot; name=&quot;gift&quot;&gt; Подарункова упаковка&lt;/label&gt;
+
+          &lt;button type=&quot;submit&quot; class=&quot;btn&quot;&gt;Замовити&lt;/button&gt;
+        &lt;/form&gt;</code></pre><figure><img src="img/part-form.png" alt="Форма у браузері"><figcaption>Форма у браузері</figcaption></figure></article><article class="part" id="l1s7"><h2>Головна сторінка WEB-застосунку</h2><figure><img src="img/app-desktop.png" alt="Головна сторінка (десктоп)"><figcaption>Головна сторінка (десктоп)</figcaption></figure></article><article class="part" id="l1s8"><h2>Код головної сторінки WEB-застосунку</h2><p class="code-title">index.html</p><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;uk&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Книгарня &quot;Сторінка&quot;&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;css/style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header class=&quot;header&quot;&gt;
+    &lt;div class=&quot;container header__inner&quot;&gt;
+      &lt;a href=&quot;index.html&quot; class=&quot;logo&quot;&gt;
+        &lt;img src=&quot;img/logo.svg&quot; alt=&quot;Логотип книгарні&quot; width=&quot;40&quot; height=&quot;40&quot;&gt;
+        &lt;span&gt;Сторінка&lt;/span&gt;
+      &lt;/a&gt;
+      &lt;button class=&quot;burger&quot; id=&quot;burger&quot; aria-label=&quot;Меню&quot;&gt;
+        &lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;
+      &lt;/button&gt;
+      &lt;nav class=&quot;nav&quot; id=&quot;nav&quot;&gt;
+        &lt;ul class=&quot;nav__list&quot;&gt;
+          &lt;li&gt;&lt;a href=&quot;#catalog&quot;&gt;Каталог&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;#prices&quot;&gt;Ціни&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;#order&quot;&gt;Замовлення&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;about.html&quot;&gt;Про проєкт&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;#&quot; id=&quot;loginBtn&quot; class=&quot;nav__login&quot;&gt;Увійти&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/nav&gt;
+    &lt;/div&gt;
+  &lt;/header&gt;
+
+  &lt;main&gt;
+    &lt;section class=&quot;hero&quot;&gt;
+      &lt;div class=&quot;container hero__inner&quot;&gt;
+        &lt;div class=&quot;hero__text&quot;&gt;
+          &lt;h1&gt;Книгарня &quot;Сторінка&quot;&lt;/h1&gt;
+          &lt;p&gt;Українська та світова література з доставкою по всій Україні. Обирайте книжку, кладіть у кошик і отримуйте вже наступного дня.&lt;/p&gt;
+          &lt;a href=&quot;#catalog&quot; class=&quot;btn&quot;&gt;До каталогу&lt;/a&gt;
+        &lt;/div&gt;
+        &lt;img class=&quot;hero__img&quot; src=&quot;img/hero.svg&quot; alt=&quot;Полиця з книжками&quot; width=&quot;600&quot; height=&quot;300&quot;&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section id=&quot;catalog&quot; class=&quot;section&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2&gt;Новинки каталогу&lt;/h2&gt;
+        &lt;div class=&quot;cards&quot;&gt;
+          &lt;article class=&quot;card&quot;&gt;
+            &lt;img src=&quot;img/book1.svg&quot; alt=&quot;Обкладинка Кобзар&quot; title=&quot;Кобзар&quot; width=&quot;200&quot; height=&quot;280&quot;&gt;
+            &lt;h3&gt;Кобзар&lt;/h3&gt;
+            &lt;p class=&quot;card__author&quot;&gt;Тарас Шевченко&lt;/p&gt;
+            &lt;p class=&quot;card__price&quot;&gt;320 грн&lt;/p&gt;
+            &lt;button class=&quot;btn btn--small&quot; data-title=&quot;Кобзар&quot;&gt;У кошик&lt;/button&gt;
+          &lt;/article&gt;
+          &lt;article class=&quot;card&quot;&gt;
+            &lt;img src=&quot;img/book2.svg&quot; alt=&quot;Обкладинка Тіні забутих предків&quot; title=&quot;Тіні забутих предків&quot; width=&quot;200&quot; height=&quot;280&quot;&gt;
+            &lt;h3&gt;Тіні забутих предків&lt;/h3&gt;
+            &lt;p class=&quot;card__author&quot;&gt;Михайло Коцюбинський&lt;/p&gt;
+            &lt;p class=&quot;card__price&quot;&gt;210 грн&lt;/p&gt;
+            &lt;button class=&quot;btn btn--small&quot; data-title=&quot;Тіні забутих предків&quot;&gt;У кошик&lt;/button&gt;
+          &lt;/article&gt;
+          &lt;article class=&quot;card&quot;&gt;
+            &lt;img src=&quot;img/book3.svg&quot; alt=&quot;Обкладинка Чистий код&quot; title=&quot;Чистий код&quot; width=&quot;200&quot; height=&quot;280&quot;&gt;
+            &lt;h3&gt;Чистий код&lt;/h3&gt;
+            &lt;p class=&quot;card__author&quot;&gt;Роберт Мартін&lt;/p&gt;
+            &lt;p class=&quot;card__price&quot;&gt;560 грн&lt;/p&gt;
+            &lt;button class=&quot;btn btn--small&quot; data-title=&quot;Чистий код&quot;&gt;У кошик&lt;/button&gt;
+          &lt;/article&gt;
+          &lt;article class=&quot;card&quot;&gt;
+            &lt;img src=&quot;img/book4.svg&quot; alt=&quot;Обкладинка Маленький принц&quot; title=&quot;Маленький принц&quot; width=&quot;200&quot; height=&quot;280&quot;&gt;
+            &lt;h3&gt;Маленький принц&lt;/h3&gt;
+            &lt;p class=&quot;card__author&quot;&gt;Антуан де Сент-Екзюпері&lt;/p&gt;
+            &lt;p class=&quot;card__price&quot;&gt;180 грн&lt;/p&gt;
+            &lt;button class=&quot;btn btn--small&quot; data-title=&quot;Маленький принц&quot;&gt;У кошик&lt;/button&gt;
+          &lt;/article&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section id=&quot;prices&quot; class=&quot;section section--light&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2&gt;Умови доставки&lt;/h2&gt;
+        &lt;table class=&quot;price-table&quot;&gt;
+          &lt;caption&gt;Вартість доставки залежно від способу&lt;/caption&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;Спосіб&lt;/th&gt;
+              &lt;th&gt;Термін&lt;/th&gt;
+              &lt;th&gt;Ціна&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Нова пошта (відділення)&lt;/td&gt;
+              &lt;td&gt;1-2 дні&lt;/td&gt;
+              &lt;td&gt;70 грн&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Кур&#x27;єр по Києву&lt;/td&gt;
+              &lt;td&gt;в день замовлення&lt;/td&gt;
+              &lt;td&gt;100 грн&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Самовивіз з магазину&lt;/td&gt;
+              &lt;td&gt;одразу&lt;/td&gt;
+              &lt;td&gt;безкоштовно&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+          &lt;tfoot&gt;
+            &lt;tr&gt;
+              &lt;td colspan=&quot;3&quot;&gt;Від 1000 грн доставка безкоштовна&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tfoot&gt;
+        &lt;/table&gt;
+
+        &lt;div class=&quot;lists&quot;&gt;
+          &lt;div&gt;
+            &lt;h3&gt;Як зробити замовлення&lt;/h3&gt;
+            &lt;ol&gt;
+              &lt;li&gt;Оберіть книжку в каталозі&lt;/li&gt;
+              &lt;li&gt;Додайте її в кошик&lt;/li&gt;
+              &lt;li&gt;Заповніть форму замовлення&lt;/li&gt;
+              &lt;li&gt;Оплатіть при отриманні&lt;/li&gt;
+            &lt;/ol&gt;
+          &lt;/div&gt;
+          &lt;div&gt;
+            &lt;h3&gt;Жанри&lt;/h3&gt;
+            &lt;ul class=&quot;genres&quot;&gt;
+              &lt;li&gt;Художня література
+                &lt;ul&gt;
+                  &lt;li&gt;Українська класика&lt;/li&gt;
+                  &lt;li&gt;Зарубіжна проза&lt;/li&gt;
+                &lt;/ul&gt;
+              &lt;/li&gt;
+              &lt;li&gt;Нон-фікшн
+                &lt;ul&gt;
+                  &lt;li&gt;Програмування&lt;/li&gt;
+                  &lt;li&gt;Історія&lt;/li&gt;
+                &lt;/ul&gt;
+              &lt;/li&gt;
+              &lt;li&gt;Дитячі книжки&lt;/li&gt;
+            &lt;/ul&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section id=&quot;order&quot; class=&quot;section&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2&gt;Форма замовлення&lt;/h2&gt;
+        &lt;form class=&quot;form&quot; id=&quot;orderForm&quot;&gt;
+          &lt;label for=&quot;name&quot;&gt;Ім&#x27;я&lt;/label&gt;
+          &lt;input type=&quot;text&quot; id=&quot;name&quot; name=&quot;name&quot; placeholder=&quot;Ваше ім&#x27;я&quot; required&gt;
+
+          &lt;label for=&quot;phone&quot;&gt;Телефон&lt;/label&gt;
+          &lt;input type=&quot;tel&quot; id=&quot;phone&quot; name=&quot;phone&quot; placeholder=&quot;+380...&quot; required&gt;
+
+          &lt;label for=&quot;book&quot;&gt;Книжка&lt;/label&gt;
+          &lt;select id=&quot;book&quot; name=&quot;book&quot;&gt;
+            &lt;option&gt;Кобзар&lt;/option&gt;
+            &lt;option&gt;Тіні забутих предків&lt;/option&gt;
+            &lt;option&gt;Чистий код&lt;/option&gt;
+            &lt;option&gt;Маленький принц&lt;/option&gt;
+          &lt;/select&gt;
+
+          &lt;label for=&quot;comment&quot;&gt;Коментар&lt;/label&gt;
+          &lt;textarea id=&quot;comment&quot; name=&quot;comment&quot; rows=&quot;3&quot;&gt;&lt;/textarea&gt;
+
+          &lt;label class=&quot;form__check&quot;&gt;&lt;input type=&quot;checkbox&quot; name=&quot;gift&quot;&gt; Подарункова упаковка&lt;/label&gt;
+
+          &lt;button type=&quot;submit&quot; class=&quot;btn&quot;&gt;Замовити&lt;/button&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;footer class=&quot;footer&quot;&gt;
+    &lt;div class=&quot;container footer__inner&quot;&gt;
+      &lt;p&gt;&amp;copy; 2026 Книгарня &quot;Сторінка&quot;&lt;/p&gt;
+      &lt;p&gt;м. Київ, просп. Берестейський, 37 | &lt;a href=&quot;mailto:info@storinka.ua&quot;&gt;info@storinka.ua&lt;/a&gt;&lt;/p&gt;
+      &lt;p&gt;&lt;a href=&quot;about.html&quot;&gt;Опис предметної галузі&lt;/a&gt;&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/footer&gt;
+
+  &lt;div class=&quot;modal&quot; id=&quot;loginModal&quot;&gt;
+    &lt;div class=&quot;modal__box&quot;&gt;
+      &lt;button class=&quot;modal__close&quot; id=&quot;closeModal&quot;&gt;&amp;times;&lt;/button&gt;
+      &lt;h2&gt;Вхід&lt;/h2&gt;
+      &lt;form id=&quot;loginForm&quot; novalidate&gt;
+        &lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;
+        &lt;input type=&quot;email&quot; id=&quot;email&quot; placeholder=&quot;example@gmail.com&quot;&gt;
+        &lt;span class=&quot;error&quot; id=&quot;emailError&quot;&gt;&lt;/span&gt;
+
+        &lt;label for=&quot;password&quot;&gt;Пароль&lt;/label&gt;
+        &lt;input type=&quot;password&quot; id=&quot;password&quot; placeholder=&quot;мінімум 6 символів&quot;&gt;
+        &lt;span class=&quot;error&quot; id=&quot;passError&quot;&gt;&lt;/span&gt;
+
+        &lt;button type=&quot;submit&quot; class=&quot;btn&quot;&gt;Увійти&lt;/button&gt;
+        &lt;p class=&quot;success&quot; id=&quot;loginOk&quot;&gt;&lt;/p&gt;
+      &lt;/form&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;script src=&quot;js/main.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre></article><article class="part" id="l1s9"><h2>Висновки</h2><p>У ході роботи я обрав предметну галузь (онлайн-книгарня), описав функціонал і бізнес-логіку, сформулював функціональні та нефункціональні вимоги. Створив репозиторії на GitHub для власного застосунку, самостійних робіт і звітного документа, налаштував GitHub Pages. Зверстав головну сторінку з заголовками, зображеннями, таблицею, списками, формою і посиланням на сторінку з описом. Також зробив шаблон звітного HTML-документа.</p></article></div></section><section class="lab" id="lab2"><nav class="side"><button class="side-btn active" data-target="l2s0">Тема, мета, місце розташування</button><button class="side-btn" data-target="l2s1">Селектори тегу</button><button class="side-btn" data-target="l2s2">Селектори класів</button><button class="side-btn" data-target="l2s3">Селектори ідентифікаторів</button><button class="side-btn" data-target="l2s4">Інші селектори</button><button class="side-btn" data-target="l2s5">CSS: Шрифти, Текст, Таблиці, Фон, Контур, Списки</button><button class="side-btn" data-target="l2s6">Резюме</button><button class="side-btn" data-target="l2s7">Висновки</button></nav><div class="content"><article class="part show" id="l2s0"><h2>Тема, мета, місце розташування</h2><h3>Тема</h3><p>Каскадні таблиці стилів. Селектори тегу, класу, ідентифікатора. Стильове оформлення текстових елементів в HTML-документах.</p><h3>Мета</h3><p>Придбати практичні навички роботи з селекторами, ідентифікаторами, списками, властивостями кольору і фону, зовнішніми та внутрішніми відступами, плаваючими елементами, оформленням текстових елементів.</p><h3>Місце розташування</h3><ul class='links'><li>Репозиторій власного WEB-застосунку: <a href="https://github.com/merynov-back/IM-41_appWEB-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_appWEB-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка WEB-застосунку: <a href="https://merynov-back.github.io/IM-41_appWEB-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_appWEB-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій звітного HTML-документа: <a href="https://github.com/merynov-back/IM-41_appRECORD-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_appRECORD-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка звітного документа: <a href="https://merynov-back.github.io/IM-41_appRECORD-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_appRECORD-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій самостійних робіт: <a href="https://github.com/merynov-back/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка самостійних робіт: <a href="https://merynov-back.github.io/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026/</a></li></ul></article><article class="part" id="l2s1"><h2>Селектори тегу</h2><p class="code-title">HTML</p><pre><code>&lt;h1&gt;Книгарня &quot;Сторінка&quot;&lt;/h1&gt;
+&lt;h2&gt;Новинки каталогу&lt;/h2&gt;</code></pre><p class="code-title">CSS</p><pre><code>body {
+  font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.5;
+  background-color: #fffdf9;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, &quot;Times New Roman&quot;, serif;
+  color: var(--green);
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}</code></pre><figure><img src="img/app-desktop.png" alt="Результат: шрифти заголовків і тексту"><figcaption>Результат: шрифти заголовків і тексту</figcaption></figure></article><article class="part" id="l2s2"><h2>Селектори класів</h2><p class="code-title">HTML</p><pre><code>&lt;article class=&quot;card&quot;&gt;...&lt;/article&gt;
+&lt;button class=&quot;btn btn--small&quot;&gt;У кошик&lt;/button&gt;</code></pre><p class="code-title">CSS</p><pre><code>.card {
+  background: #fff;
+  border: 1px solid #e5dccd;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fadeIn 0.6s ease-out both;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75em 1.5em;
+  background-color: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}</code></pre><figure><img src="img/part-images.png" alt="Результат: картки та кнопки"><figcaption>Результат: картки та кнопки</figcaption></figure></article><article class="part" id="l2s3"><h2>Селектори ідентифікаторів</h2><p class="code-title">HTML</p><pre><code>&lt;section id=&quot;catalog&quot; class=&quot;section&quot;&gt;...&lt;/section&gt;
+&lt;section id=&quot;order&quot; class=&quot;section&quot;&gt;...&lt;/section&gt;</code></pre><p class="code-title">CSS</p><pre><code>#catalog h2 {
+  text-align: center;
+}
+
+#order {
+  background-color: #fff;
+}</code></pre></article><article class="part" id="l2s4"><h2>Інші селектори</h2><p>Універсальний, дочірній, сусідній, селектори атрибутів та псевдокласи:</p><p class="code-title">CSS</p><pre><code>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.nav__list &gt; li {
+  list-style: none;
+}
+
+.hero__text h1 + p {
+  font-size: 1.15rem;
+  margin-bottom: 1.5rem;
+}
+
+input[type=&quot;text&quot;],
+input[type=&quot;tel&quot;],
+input[type=&quot;email&quot;],
+input[type=&quot;password&quot;],
+select,
+textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font: inherit;
+}
+
+input[required] {
+  border-left: 4px solid var(--orange);
+}
+
+.price-table tbody tr:nth-child(even) {
+  background-color: #faf5ec;
+}</code></pre></article><article class="part" id="l2s5"><h2>CSS: Шрифти, Текст, Таблиці, Фон, Контур, Списки</h2><h3>Шрифти і текст</h3><pre><code>h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card__author {
+  font-style: italic;
+  color: #777;
+}</code></pre><h3>Фон</h3><pre><code>.section--light {
+  background: var(--beige) url(&quot;../img/logo.svg&quot;) no-repeat right 2rem bottom 2rem;
+  background-size: 6rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, var(--beige), #fff);
+  padding: 3rem 0;
+}</code></pre><h3>Контур</h3><pre><code>.btn:focus {
+  outline: 3px dashed var(--green);
+  outline-offset: 3px;
+}</code></pre><h3>Таблиці</h3><pre><code>.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+  background-color: #fff;
+}
+
+.price-table th,
+.price-table td {
+  border: 1px solid #d8cbb5;
+  padding: 0.7rem 1rem;
+  text-align: left;
+}
+
+.price-table caption {
+  caption-side: bottom;
+  padding-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #777;
+}</code></pre><figure><img src="img/part-table.png" alt="Оформлена таблиця"><figcaption>Оформлена таблиця</figcaption></figure><h3>Багаторівневі списки</h3><pre><code>.lists ol li::marker {
+  color: var(--orange);
+  font-weight: bold;
+}
+
+.genres {
+  list-style-type: square;
+  padding-left: 1.5rem;
+}
+
+.genres ul {
+  list-style-type: circle;
+  padding-left: 1.5rem;
+  color: #666;
+}</code></pre><figure><img src="img/part-lists.png" alt="Оформлені списки"><figcaption>Оформлені списки</figcaption></figure><h3>CSS просунутий</h3><p>Змінні CSS (custom properties), градієнти, transition, анімації через @keyframes:</p><pre><code>:root {
+  --green: #2f5d50;
+  --beige: #f4e9d8;
+  --orange: #c0623b;
+  --text: #2b2b2b;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}</code></pre></article><article class="part" id="l2s6"><h2>Резюме</h2><p>Резюме зверстане окремим проєктом: <a href="https://merynov-back.github.io/IM-41_resume-MerynovDmytro/" target="_blank">жива сторінка резюме</a>.</p><figure><img src="img/resume.png" alt="Резюме"><figcaption>Резюме</figcaption></figure></article><article class="part" id="l2s7"><h2>Висновки</h2><p>У цій роботі я застосував у своєму застосунку селектори тегів, класів та ідентифікаторів, а також універсальний, дочірній, сусідній селектори і селектори атрибутів. Оформив шрифти, текст, фон, таблицю і багаторівневі списки, використав змінні CSS, градієнти та анімації. Зверстав резюме і почав верстку звітного HTML-документа, де розмістив результати ЛР №1 і №2.</p></article></div></section><section class="lab" id="lab3"><nav class="side"><button class="side-btn active" data-target="l3s0">Тема, мета, місце розташування</button><button class="side-btn" data-target="l3s1">Завдання 1. Власний сайт</button><button class="side-btn" data-target="l3s2">HTML та CSS код головної сторінки</button><button class="side-btn" data-target="l3s3">Завдання 2. Таблична верстка</button><button class="side-btn" data-target="l3s4">Завдання 2. Блокова верстка</button><button class="side-btn" data-target="l3s5">Завдання 3. FLEXBOX</button><button class="side-btn" data-target="l3s6">Адаптивна верстка. Медіа-запити</button><button class="side-btn" data-target="l3s7">Висновки</button></nav><div class="content"><article class="part show" id="l3s0"><h2>Тема, мета, місце розташування</h2><h3>Тема</h3><p>Верстка HTML-документу. Блокова верстка. Верстка засобами CSS та FLEXBOX. Адаптивна верстка. Медіа-запити. Метатег viewport.</p><h3>Мета</h3><p>Придбати практичні навички верстки сторінок засобами CSS, верстки на основі плаваючих елементів, з'ясувати переваги та недоліки типів макетів; придбати навички верстки засобами CSS та FLEXBOX.</p><h3>Місце розташування</h3><ul class='links'><li>Репозиторій власного WEB-застосунку: <a href="https://github.com/merynov-back/IM-41_appWEB-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_appWEB-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка WEB-застосунку: <a href="https://merynov-back.github.io/IM-41_appWEB-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_appWEB-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій звітного HTML-документа: <a href="https://github.com/merynov-back/IM-41_appRECORD-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_appRECORD-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка звітного документа: <a href="https://merynov-back.github.io/IM-41_appRECORD-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_appRECORD-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій самостійних робіт: <a href="https://github.com/merynov-back/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка самостійних робіт: <a href="https://merynov-back.github.io/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026/</a></li></ul></article><article class="part" id="l3s1"><h2>Завдання 1. Власний сайт</h2><p>Тип макету: адаптивний. Сітка карток зроблена на CSS Grid, шапка і підвал на Flexbox. На ширині до 600px меню ховається у бургер-меню. Розміри задані у rem, %, vw, тому сторінка масштабується.</p><p>Файлова структура: index.html, about.html, css/style.css, js/main.js, img/.</p><figure><img src="img/app-desktop.png" alt="Головна сторінка, десктоп"><figcaption>Головна сторінка, десктоп</figcaption></figure></article><article class="part" id="l3s2"><h2>HTML та CSS код головної сторінки</h2><p class="code-title">index.html</p><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;uk&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Книгарня &quot;Сторінка&quot;&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;css/style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;header class=&quot;header&quot;&gt;
+    &lt;div class=&quot;container header__inner&quot;&gt;
+      &lt;a href=&quot;index.html&quot; class=&quot;logo&quot;&gt;
+        &lt;img src=&quot;img/logo.svg&quot; alt=&quot;Логотип книгарні&quot; width=&quot;40&quot; height=&quot;40&quot;&gt;
+        &lt;span&gt;Сторінка&lt;/span&gt;
+      &lt;/a&gt;
+      &lt;button class=&quot;burger&quot; id=&quot;burger&quot; aria-label=&quot;Меню&quot;&gt;
+        &lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;&lt;span&gt;&lt;/span&gt;
+      &lt;/button&gt;
+      &lt;nav class=&quot;nav&quot; id=&quot;nav&quot;&gt;
+        &lt;ul class=&quot;nav__list&quot;&gt;
+          &lt;li&gt;&lt;a href=&quot;#catalog&quot;&gt;Каталог&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;#prices&quot;&gt;Ціни&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;#order&quot;&gt;Замовлення&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;about.html&quot;&gt;Про проєкт&lt;/a&gt;&lt;/li&gt;
+          &lt;li&gt;&lt;a href=&quot;#&quot; id=&quot;loginBtn&quot; class=&quot;nav__login&quot;&gt;Увійти&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+      &lt;/nav&gt;
+    &lt;/div&gt;
+  &lt;/header&gt;
+
+  &lt;main&gt;
+    &lt;section class=&quot;hero&quot;&gt;
+      &lt;div class=&quot;container hero__inner&quot;&gt;
+        &lt;div class=&quot;hero__text&quot;&gt;
+          &lt;h1&gt;Книгарня &quot;Сторінка&quot;&lt;/h1&gt;
+          &lt;p&gt;Українська та світова література з доставкою по всій Україні. Обирайте книжку, кладіть у кошик і отримуйте вже наступного дня.&lt;/p&gt;
+          &lt;a href=&quot;#catalog&quot; class=&quot;btn&quot;&gt;До каталогу&lt;/a&gt;
+        &lt;/div&gt;
+        &lt;img class=&quot;hero__img&quot; src=&quot;img/hero.svg&quot; alt=&quot;Полиця з книжками&quot; width=&quot;600&quot; height=&quot;300&quot;&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section id=&quot;catalog&quot; class=&quot;section&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2&gt;Новинки каталогу&lt;/h2&gt;
+        &lt;div class=&quot;cards&quot;&gt;
+          &lt;article class=&quot;card&quot;&gt;
+            &lt;img src=&quot;img/book1.svg&quot; alt=&quot;Обкладинка Кобзар&quot; title=&quot;Кобзар&quot; width=&quot;200&quot; height=&quot;280&quot;&gt;
+            &lt;h3&gt;Кобзар&lt;/h3&gt;
+            &lt;p class=&quot;card__author&quot;&gt;Тарас Шевченко&lt;/p&gt;
+            &lt;p class=&quot;card__price&quot;&gt;320 грн&lt;/p&gt;
+            &lt;button class=&quot;btn btn--small&quot; data-title=&quot;Кобзар&quot;&gt;У кошик&lt;/button&gt;
+          &lt;/article&gt;
+          &lt;article class=&quot;card&quot;&gt;
+            &lt;img src=&quot;img/book2.svg&quot; alt=&quot;Обкладинка Тіні забутих предків&quot; title=&quot;Тіні забутих предків&quot; width=&quot;200&quot; height=&quot;280&quot;&gt;
+            &lt;h3&gt;Тіні забутих предків&lt;/h3&gt;
+            &lt;p class=&quot;card__author&quot;&gt;Михайло Коцюбинський&lt;/p&gt;
+            &lt;p class=&quot;card__price&quot;&gt;210 грн&lt;/p&gt;
+            &lt;button class=&quot;btn btn--small&quot; data-title=&quot;Тіні забутих предків&quot;&gt;У кошик&lt;/button&gt;
+          &lt;/article&gt;
+          &lt;article class=&quot;card&quot;&gt;
+            &lt;img src=&quot;img/book3.svg&quot; alt=&quot;Обкладинка Чистий код&quot; title=&quot;Чистий код&quot; width=&quot;200&quot; height=&quot;280&quot;&gt;
+            &lt;h3&gt;Чистий код&lt;/h3&gt;
+            &lt;p class=&quot;card__author&quot;&gt;Роберт Мартін&lt;/p&gt;
+            &lt;p class=&quot;card__price&quot;&gt;560 грн&lt;/p&gt;
+            &lt;button class=&quot;btn btn--small&quot; data-title=&quot;Чистий код&quot;&gt;У кошик&lt;/button&gt;
+          &lt;/article&gt;
+          &lt;article class=&quot;card&quot;&gt;
+            &lt;img src=&quot;img/book4.svg&quot; alt=&quot;Обкладинка Маленький принц&quot; title=&quot;Маленький принц&quot; width=&quot;200&quot; height=&quot;280&quot;&gt;
+            &lt;h3&gt;Маленький принц&lt;/h3&gt;
+            &lt;p class=&quot;card__author&quot;&gt;Антуан де Сент-Екзюпері&lt;/p&gt;
+            &lt;p class=&quot;card__price&quot;&gt;180 грн&lt;/p&gt;
+            &lt;button class=&quot;btn btn--small&quot; data-title=&quot;Маленький принц&quot;&gt;У кошик&lt;/button&gt;
+          &lt;/article&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section id=&quot;prices&quot; class=&quot;section section--light&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2&gt;Умови доставки&lt;/h2&gt;
+        &lt;table class=&quot;price-table&quot;&gt;
+          &lt;caption&gt;Вартість доставки залежно від способу&lt;/caption&gt;
+          &lt;thead&gt;
+            &lt;tr&gt;
+              &lt;th&gt;Спосіб&lt;/th&gt;
+              &lt;th&gt;Термін&lt;/th&gt;
+              &lt;th&gt;Ціна&lt;/th&gt;
+            &lt;/tr&gt;
+          &lt;/thead&gt;
+          &lt;tbody&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Нова пошта (відділення)&lt;/td&gt;
+              &lt;td&gt;1-2 дні&lt;/td&gt;
+              &lt;td&gt;70 грн&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Кур&#x27;єр по Києву&lt;/td&gt;
+              &lt;td&gt;в день замовлення&lt;/td&gt;
+              &lt;td&gt;100 грн&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+              &lt;td&gt;Самовивіз з магазину&lt;/td&gt;
+              &lt;td&gt;одразу&lt;/td&gt;
+              &lt;td&gt;безкоштовно&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tbody&gt;
+          &lt;tfoot&gt;
+            &lt;tr&gt;
+              &lt;td colspan=&quot;3&quot;&gt;Від 1000 грн доставка безкоштовна&lt;/td&gt;
+            &lt;/tr&gt;
+          &lt;/tfoot&gt;
+        &lt;/table&gt;
+
+        &lt;div class=&quot;lists&quot;&gt;
+          &lt;div&gt;
+            &lt;h3&gt;Як зробити замовлення&lt;/h3&gt;
+            &lt;ol&gt;
+              &lt;li&gt;Оберіть книжку в каталозі&lt;/li&gt;
+              &lt;li&gt;Додайте її в кошик&lt;/li&gt;
+              &lt;li&gt;Заповніть форму замовлення&lt;/li&gt;
+              &lt;li&gt;Оплатіть при отриманні&lt;/li&gt;
+            &lt;/ol&gt;
+          &lt;/div&gt;
+          &lt;div&gt;
+            &lt;h3&gt;Жанри&lt;/h3&gt;
+            &lt;ul class=&quot;genres&quot;&gt;
+              &lt;li&gt;Художня література
+                &lt;ul&gt;
+                  &lt;li&gt;Українська класика&lt;/li&gt;
+                  &lt;li&gt;Зарубіжна проза&lt;/li&gt;
+                &lt;/ul&gt;
+              &lt;/li&gt;
+              &lt;li&gt;Нон-фікшн
+                &lt;ul&gt;
+                  &lt;li&gt;Програмування&lt;/li&gt;
+                  &lt;li&gt;Історія&lt;/li&gt;
+                &lt;/ul&gt;
+              &lt;/li&gt;
+              &lt;li&gt;Дитячі книжки&lt;/li&gt;
+            &lt;/ul&gt;
+          &lt;/div&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+
+    &lt;section id=&quot;order&quot; class=&quot;section&quot;&gt;
+      &lt;div class=&quot;container&quot;&gt;
+        &lt;h2&gt;Форма замовлення&lt;/h2&gt;
+        &lt;form class=&quot;form&quot; id=&quot;orderForm&quot;&gt;
+          &lt;label for=&quot;name&quot;&gt;Ім&#x27;я&lt;/label&gt;
+          &lt;input type=&quot;text&quot; id=&quot;name&quot; name=&quot;name&quot; placeholder=&quot;Ваше ім&#x27;я&quot; required&gt;
+
+          &lt;label for=&quot;phone&quot;&gt;Телефон&lt;/label&gt;
+          &lt;input type=&quot;tel&quot; id=&quot;phone&quot; name=&quot;phone&quot; placeholder=&quot;+380...&quot; required&gt;
+
+          &lt;label for=&quot;book&quot;&gt;Книжка&lt;/label&gt;
+          &lt;select id=&quot;book&quot; name=&quot;book&quot;&gt;
+            &lt;option&gt;Кобзар&lt;/option&gt;
+            &lt;option&gt;Тіні забутих предків&lt;/option&gt;
+            &lt;option&gt;Чистий код&lt;/option&gt;
+            &lt;option&gt;Маленький принц&lt;/option&gt;
+          &lt;/select&gt;
+
+          &lt;label for=&quot;comment&quot;&gt;Коментар&lt;/label&gt;
+          &lt;textarea id=&quot;comment&quot; name=&quot;comment&quot; rows=&quot;3&quot;&gt;&lt;/textarea&gt;
+
+          &lt;label class=&quot;form__check&quot;&gt;&lt;input type=&quot;checkbox&quot; name=&quot;gift&quot;&gt; Подарункова упаковка&lt;/label&gt;
+
+          &lt;button type=&quot;submit&quot; class=&quot;btn&quot;&gt;Замовити&lt;/button&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    &lt;/section&gt;
+  &lt;/main&gt;
+
+  &lt;footer class=&quot;footer&quot;&gt;
+    &lt;div class=&quot;container footer__inner&quot;&gt;
+      &lt;p&gt;&amp;copy; 2026 Книгарня &quot;Сторінка&quot;&lt;/p&gt;
+      &lt;p&gt;м. Київ, просп. Берестейський, 37 | &lt;a href=&quot;mailto:info@storinka.ua&quot;&gt;info@storinka.ua&lt;/a&gt;&lt;/p&gt;
+      &lt;p&gt;&lt;a href=&quot;about.html&quot;&gt;Опис предметної галузі&lt;/a&gt;&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/footer&gt;
+
+  &lt;div class=&quot;modal&quot; id=&quot;loginModal&quot;&gt;
+    &lt;div class=&quot;modal__box&quot;&gt;
+      &lt;button class=&quot;modal__close&quot; id=&quot;closeModal&quot;&gt;&amp;times;&lt;/button&gt;
+      &lt;h2&gt;Вхід&lt;/h2&gt;
+      &lt;form id=&quot;loginForm&quot; novalidate&gt;
+        &lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;
+        &lt;input type=&quot;email&quot; id=&quot;email&quot; placeholder=&quot;example@gmail.com&quot;&gt;
+        &lt;span class=&quot;error&quot; id=&quot;emailError&quot;&gt;&lt;/span&gt;
+
+        &lt;label for=&quot;password&quot;&gt;Пароль&lt;/label&gt;
+        &lt;input type=&quot;password&quot; id=&quot;password&quot; placeholder=&quot;мінімум 6 символів&quot;&gt;
+        &lt;span class=&quot;error&quot; id=&quot;passError&quot;&gt;&lt;/span&gt;
+
+        &lt;button type=&quot;submit&quot; class=&quot;btn&quot;&gt;Увійти&lt;/button&gt;
+        &lt;p class=&quot;success&quot; id=&quot;loginOk&quot;&gt;&lt;/p&gt;
+      &lt;/form&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;script src=&quot;js/main.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><p class="code-title">css/style.css</p><pre><code>/* universal selector */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --green: #2f5d50;
+  --beige: #f4e9d8;
+  --orange: #c0623b;
+  --text: #2b2b2b;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+/* tag selectors */
+body {
+  font-family: &quot;Segoe UI&quot;, Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.5;
+  background-color: #fffdf9;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, &quot;Times New Roman&quot;, serif;
+  color: var(--green);
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+a {
+  color: var(--green);
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* class selectors */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section--light {
+  background: var(--beige) url(&quot;../img/logo.svg&quot;) no-repeat right 2rem bottom 2rem;
+  background-size: 6rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75em 1.5em;
+  background-color: var(--orange);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background-color: #a14e2c;
+  transform: translateY(-2px);
+}
+
+.btn:focus {
+  outline: 3px dashed var(--green);
+  outline-offset: 3px;
+}
+
+.btn--small {
+  padding: 0.5em 1em;
+  font-size: 0.9rem;
+}
+
+/* header */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: var(--green);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 4.5rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* child selector */
+.nav__list &gt; li {
+  list-style: none;
+}
+
+.nav__list {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav__list a {
+  color: var(--beige);
+  padding: 0.3rem 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.nav__list a:hover {
+  border-bottom-color: var(--beige);
+}
+
+.nav__login {
+  border: 1px solid var(--beige) !important;
+  border-radius: 4px;
+  padding: 0.3rem 0.8rem !important;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.burger span {
+  width: 28px;
+  height: 3px;
+  background-color: #fff;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.burger.active span:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+
+.burger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.active span:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+/* hero */
+.hero {
+  background: linear-gradient(135deg, var(--beige), #fff);
+  padding: 3rem 0;
+}
+
+.hero__inner {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero__text {
+  flex: 1;
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* adjacent sibling selector */
+.hero__text h1 + p {
+  font-size: 1.15rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero__img {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e5dccd;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fadeIn 0.6s ease-out both;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+  border-radius: 4px;
+  margin-bottom: 0.8rem;
+}
+
+.card h3 {
+  font-size: 1.1rem;
+}
+
+.card__author {
+  font-style: italic;
+  color: #777;
+}
+
+.card__price {
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+/* id selectors */
+#catalog h2 {
+  text-align: center;
+}
+
+#order {
+  background-color: #fff;
+}
+
+/* table */
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 2rem;
+  background-color: #fff;
+}
+
+.price-table caption {
+  caption-side: bottom;
+  padding-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+.price-table th,
+.price-table td {
+  border: 1px solid #d8cbb5;
+  padding: 0.7rem 1rem;
+  text-align: left;
+}
+
+.price-table th {
+  background-color: var(--green);
+  color: #fff;
+}
+
+.price-table tbody tr:nth-child(even) {
+  background-color: #faf5ec;
+}
+
+.price-table tfoot td {
+  font-weight: bold;
+  text-align: center;
+}
+
+/* lists */
+.lists {
+  display: flex;
+  gap: 3rem;
+}
+
+.lists ol {
+  padding-left: 1.5rem;
+}
+
+.lists ol li::marker {
+  color: var(--orange);
+  font-weight: bold;
+}
+
+.genres {
+  list-style-type: square;
+  padding-left: 1.5rem;
+}
+
+.genres ul {
+  list-style-type: circle;
+  padding-left: 1.5rem;
+  color: #666;
+}
+
+/* form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  max-width: 30rem;
+}
+
+/* attribute selectors */
+input[type=&quot;text&quot;],
+input[type=&quot;tel&quot;],
+input[type=&quot;email&quot;],
+input[type=&quot;password&quot;],
+select,
+textarea {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font: inherit;
+}
+
+input[required] {
+  border-left: 4px solid var(--orange);
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid var(--green);
+}
+
+.form__check {
+  margin: 0.5rem 0;
+}
+
+.form .btn {
+  align-self: flex-start;
+}
+
+/* footer */
+.footer {
+  background-color: #1f3d35;
+  color: var(--beige);
+  padding: 2rem 0;
+}
+
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer a {
+  color: var(--beige);
+  text-decoration: underline;
+}
+
+/* about page */
+.about p,
+.about ul,
+.about ol {
+  margin-bottom: 1.2rem;
+}
+
+.about ul,
+.about ol {
+  padding-left: 1.5rem;
+}
+
+/* modal */
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  background-color: rgba(0, 0, 0, 0.5);
+  align-items: center;
+  justify-content: center;
+}
+
+.modal.open {
+  display: flex;
+}
+
+.modal__box {
+  position: relative;
+  width: 90%;
+  max-width: 24rem;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.modal__box form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.modal__close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.8rem;
+  border: none;
+  background: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+.error {
+  color: #c62828;
+  font-size: 0.85rem;
+  min-height: 1em;
+}
+
+.success {
+  color: var(--green);
+  font-weight: bold;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* tablet */
+@media (min-width: 601px) and (max-width: 992px) {
+  html {
+    font-size: 15px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav__list {
+    gap: 1rem;
+  }
+}
+
+/* mobile */
+@media (max-width: 600px) {
+  html {
+    font-size: 14px;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .nav {
+    position: absolute;
+    top: 4.5rem;
+    left: 0;
+    width: 100vw;
+    max-height: 0;
+    overflow: hidden;
+    background-color: var(--green);
+    transition: max-height 0.4s ease;
+  }
+
+  .nav.open {
+    max-height: 20rem;
+  }
+
+  .nav--static {
+    position: static;
+    width: auto;
+    max-height: none;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 0;
+    padding: 1rem 5%;
+  }
+
+  .nav__list a {
+    display: block;
+    padding: 0.7rem 0;
+  }
+
+  .hero__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .lists {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .price-table th,
+  .price-table td {
+    padding: 0.5rem;
+  }
+}
+
+@media (max-width: 600px) and (orientation: landscape), (min-width: 601px) and (max-width: 992px) and (orientation: landscape) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}</code></pre><p class="code-title">js/main.js</p><pre><code>const burger = document.getElementById(&quot;burger&quot;);
+const nav = document.getElementById(&quot;nav&quot;);
+
+burger.addEventListener(&quot;click&quot;, () =&gt; {
+  burger.classList.toggle(&quot;active&quot;);
+  nav.classList.toggle(&quot;open&quot;);
+});
+
+nav.querySelectorAll(&quot;a&quot;).forEach((link) =&gt; {
+  link.addEventListener(&quot;click&quot;, () =&gt; {
+    burger.classList.remove(&quot;active&quot;);
+    nav.classList.remove(&quot;open&quot;);
+  });
+});
+
+// cart
+let cartCount = 0;
+document.querySelectorAll(&quot;.card .btn&quot;).forEach((btn) =&gt; {
+  btn.addEventListener(&quot;click&quot;, () =&gt; {
+    cartCount++;
+    btn.textContent = &quot;Додано&quot;;
+    console.log(`Книжка &quot;${btn.dataset.title}&quot; в кошику. Всього: ${cartCount}`);
+  });
+});
+
+document.getElementById(&quot;orderForm&quot;).addEventListener(&quot;submit&quot;, (e) =&gt; {
+  e.preventDefault();
+  alert(&quot;Дякуємо! Ми зателефонуємо для підтвердження замовлення.&quot;);
+  e.target.reset();
+});
+
+// login window (LR4 task 10)
+const modal = document.getElementById(&quot;loginModal&quot;);
+const loginForm = document.getElementById(&quot;loginForm&quot;);
+const emailInput = document.getElementById(&quot;email&quot;);
+const passInput = document.getElementById(&quot;password&quot;);
+const emailError = document.getElementById(&quot;emailError&quot;);
+const passError = document.getElementById(&quot;passError&quot;);
+const loginOk = document.getElementById(&quot;loginOk&quot;);
+
+document.getElementById(&quot;loginBtn&quot;).addEventListener(&quot;click&quot;, (e) =&gt; {
+  e.preventDefault();
+  modal.classList.add(&quot;open&quot;);
+});
+
+if (location.hash === &quot;#login&quot;) {
+  modal.classList.add(&quot;open&quot;);
+}
+
+document.getElementById(&quot;closeModal&quot;).addEventListener(&quot;click&quot;, () =&gt; {
+  modal.classList.remove(&quot;open&quot;);
+});
+
+modal.addEventListener(&quot;click&quot;, (e) =&gt; {
+  if (e.target === modal) modal.classList.remove(&quot;open&quot;);
+});
+
+function checkEmail(value) {
+  const re = /^[\w.-]+@[\w-]+\.[a-z]{2,}$/i;
+  if (value === &quot;&quot;) return &quot;Введіть email&quot;;
+  if (!re.test(value)) return &quot;Некоректний email&quot;;
+  return &quot;&quot;;
+}
+
+function checkPassword(value) {
+  if (value === &quot;&quot;) return &quot;Введіть пароль&quot;;
+  if (value.length &lt; 6) return &quot;Пароль має бути не менше 6 символів&quot;;
+  if (!/\d/.test(value)) return &quot;Пароль має містити хоча б одну цифру&quot;;
+  return &quot;&quot;;
+}
+
+loginForm.addEventListener(&quot;submit&quot;, (e) =&gt; {
+  e.preventDefault();
+  const emailMsg = checkEmail(emailInput.value.trim());
+  const passMsg = checkPassword(passInput.value);
+
+  emailError.textContent = emailMsg;
+  passError.textContent = passMsg;
+  loginOk.textContent = &quot;&quot;;
+
+  if (emailMsg === &quot;&quot; &amp;&amp; passMsg === &quot;&quot;) {
+    loginOk.textContent = `Вітаємо, ${emailInput.value.split(&quot;@&quot;)[0]}!`;
+    loginForm.reset();
+  }
+});</code></pre></article><article class="part" id="l3s3"><h2>Завдання 2. Таблична верстка</h2><h3>Фіксована (варіант 1)</h3><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;uk&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;title&gt;Фіксована таблична верстка&lt;/title&gt;
+  &lt;style&gt;
+    body { margin: 0; font-family: Arial, sans-serif; }
+    table { width: 960px; margin: 0 auto; border-collapse: collapse; }
+    td { padding: 15px; vertical-align: top; }
+    .head, .foot { background: #1565c0; color: #fff; height: 60px; }
+    .side { background: #ffc107; width: 200px; height: 400px; }
+    .main { background: #fff; border: 1px solid #ccc; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;table&gt;
+    &lt;tr&gt;&lt;td class=&quot;head&quot; colspan=&quot;3&quot;&gt;1. Шапка&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class=&quot;side&quot;&gt;5. Ліва колонка&lt;/td&gt;
+      &lt;td class=&quot;main&quot;&gt;4. Основний контент&lt;/td&gt;
+      &lt;td class=&quot;side&quot;&gt;2. Права колонка&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;&lt;td class=&quot;foot&quot; colspan=&quot;3&quot;&gt;3. Підвал&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><figure><img src="img/table-fixed.png" alt="Фіксована таблична верстка"><figcaption>Фіксована таблична верстка</figcaption></figure><h3>Гумова</h3><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;uk&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;title&gt;Гумова таблична верстка&lt;/title&gt;
+  &lt;style&gt;
+    body { margin: 0; font-family: Arial, sans-serif; }
+    table { width: 100%; border-collapse: collapse; }
+    td { padding: 15px; vertical-align: top; }
+    .head, .foot { background: #1565c0; color: #fff; height: 60px; }
+    .side { background: #ffc107; width: 20%; height: 400px; }
+    .main { background: #fff; border: 1px solid #ccc; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;table&gt;
+    &lt;tr&gt;&lt;td class=&quot;head&quot; colspan=&quot;3&quot;&gt;1. Шапка&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class=&quot;side&quot;&gt;5. Ліва колонка&lt;/td&gt;
+      &lt;td class=&quot;main&quot;&gt;4. Основний контент&lt;/td&gt;
+      &lt;td class=&quot;side&quot;&gt;2. Права колонка&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;&lt;td class=&quot;foot&quot; colspan=&quot;3&quot;&gt;3. Підвал&lt;/td&gt;&lt;/tr&gt;
+  &lt;/table&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><figure><img src="img/table-rubber.png" alt="Гумова таблична верстка"><figcaption>Гумова таблична верстка</figcaption></figure></article><article class="part" id="l3s4"><h2>Завдання 2. Блокова верстка</h2><h3>Фіксована (варіант 2)</h3><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;uk&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;title&gt;Фіксована блокова верстка&lt;/title&gt;
+  &lt;style&gt;
+    body { margin: 0; font-family: Arial, sans-serif; }
+    .page { width: 960px; margin: 0 auto; }
+    .header, .footer { background: #ffc107; padding: 15px; height: 40px; }
+    .header .search { display: inline-block; width: 200px; height: 20px; background: #fff; border: 1px solid #333; }
+    .left { float: left; width: 200px; height: 420px; background: #1565c0; color: #fff; padding: 15px; box-sizing: border-box; }
+    .content { margin-left: 200px; padding: 15px; }
+    .banner { background: #ef5350; height: 30px; margin-bottom: 15px; }
+    .center { float: left; width: 440px; height: 330px; border: 1px solid #ccc; padding: 10px; box-sizing: border-box; }
+    .right { float: right; width: 240px; height: 330px; background: #1565c0; color: #fff; padding: 10px; box-sizing: border-box; }
+    .footer { clear: both; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class=&quot;page&quot;&gt;
+    &lt;div class=&quot;header&quot;&gt;&lt;span class=&quot;search&quot;&gt;&lt;/span&gt; 1. Шапка&lt;/div&gt;
+    &lt;div class=&quot;left&quot;&gt;2. Меню&lt;/div&gt;
+    &lt;div class=&quot;content&quot;&gt;
+      &lt;div class=&quot;banner&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;center&quot;&gt;3. Контент&lt;/div&gt;
+      &lt;div class=&quot;right&quot;&gt;4. Бокова панель&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;footer&quot;&gt;5. Підвал&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><figure><img src="img/blocks-fixed.png" alt="Фіксована блокова верстка"><figcaption>Фіксована блокова верстка</figcaption></figure><h3>Гумова</h3><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;uk&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;title&gt;Гумова блокова верстка&lt;/title&gt;
+  &lt;style&gt;
+    body { margin: 0; font-family: Arial, sans-serif; }
+    .page { width: 100%; }
+    .header, .footer { background: #ffc107; padding: 15px; height: 40px; }
+    .header .search { display: inline-block; width: 200px; height: 20px; background: #fff; border: 1px solid #333; }
+    .left { float: left; width: 20%; height: 420px; background: #1565c0; color: #fff; padding: 15px; box-sizing: border-box; }
+    .content { margin-left: 20%; padding: 15px; }
+    .banner { background: #ef5350; height: 30px; margin-bottom: 15px; }
+    .center { float: left; width: 63%; height: 330px; border: 1px solid #ccc; padding: 10px; box-sizing: border-box; }
+    .right { float: right; width: 33%; height: 330px; background: #1565c0; color: #fff; padding: 10px; box-sizing: border-box; }
+    .footer { clear: both; }
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class=&quot;page&quot;&gt;
+    &lt;div class=&quot;header&quot;&gt;&lt;span class=&quot;search&quot;&gt;&lt;/span&gt; 1. Шапка&lt;/div&gt;
+    &lt;div class=&quot;left&quot;&gt;2. Меню&lt;/div&gt;
+    &lt;div class=&quot;content&quot;&gt;
+      &lt;div class=&quot;banner&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;center&quot;&gt;3. Контент&lt;/div&gt;
+      &lt;div class=&quot;right&quot;&gt;4. Бокова панель&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;footer&quot;&gt;5. Підвал&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><figure><img src="img/blocks-rubber.png" alt="Гумова блокова верстка"><figcaption>Гумова блокова верстка</figcaption></figure></article><article class="part" id="l3s5"><h2>Завдання 3. FLEXBOX</h2><p>Варіант 1. Меню, блок "Для кого розроблена програма", галерея і блок партнерів зроблені на flexbox.</p><figure><img src="img/flexbox.png" alt="Сторінка на flexbox"><figcaption>Сторінка на flexbox</figcaption></figure><p class="code-title">flexbox.html</p><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;uk&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;Flexbox - варіант 1&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;flexbox.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;nav class=&quot;menu&quot;&gt;
+    &lt;a href=&quot;#&quot;&gt;Форми навчання&lt;/a&gt;
+    &lt;a href=&quot;#&quot;&gt;Заходи&lt;/a&gt;
+    &lt;a href=&quot;#&quot;&gt;Про Академію&lt;/a&gt;
+    &lt;a href=&quot;#&quot;&gt;Контакти&lt;/a&gt;
+    &lt;select class=&quot;city&quot;&gt;
+      &lt;option&gt;Київ&lt;/option&gt;
+      &lt;option&gt;Львів&lt;/option&gt;
+      &lt;option&gt;Харків&lt;/option&gt;
+    &lt;/select&gt;
+  &lt;/nav&gt;
+
+  &lt;section class=&quot;block&quot;&gt;
+    &lt;h2 class=&quot;title&quot; data-bg=&quot;Для кого&quot;&gt;Для кого розроблена програма&lt;/h2&gt;
+    &lt;div class=&quot;who&quot;&gt;
+      &lt;div class=&quot;who__col&quot;&gt;
+        &lt;div class=&quot;who__text&quot;&gt;
+          &lt;h3&gt;Школярі та випускники (15-18 років)&lt;/h3&gt;
+          &lt;p&gt;отримають першу професію, не відкладаючи на потім свою мрію стати програмістом&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;photo photo--1&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;who__col&quot;&gt;
+        &lt;div class=&quot;photo photo--2&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;who__text&quot;&gt;
+          &lt;h3&gt;Студенти ВНЗ (18-23 роки)&lt;/h3&gt;
+          &lt;p&gt;освоять другу спеціальність паралельно з університетською освітою&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;who__col&quot;&gt;
+        &lt;div class=&quot;who__text&quot;&gt;
+          &lt;h3&gt;Представники інших професій (23-55 років)&lt;/h3&gt;
+          &lt;p&gt;яких не влаштовує поточна кар&#x27;єра і фінансова перспектива, зможуть перевчитися на розробника ПЗ&lt;/p&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;photo photo--3&quot;&gt;&lt;/div&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;who__col&quot;&gt;
+        &lt;div class=&quot;photo photo--4&quot;&gt;&lt;/div&gt;
+        &lt;div class=&quot;who__text&quot;&gt;
+          &lt;h3&gt;Всі бажаючі підвищити ІТ-кваліфікацію&lt;/h3&gt;
+          &lt;p&gt;систематизують свої знання і отримають робочі навички, затребувані сучасному ІТ&lt;/p&gt;
+        &lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;block&quot;&gt;
+    &lt;h2 class=&quot;title&quot; data-bg=&quot;Навчання&quot;&gt;Як проходить навчання&lt;/h2&gt;
+    &lt;div class=&quot;gallery&quot;&gt;
+      &lt;div class=&quot;gallery__item photo photo--1&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;gallery__item photo photo--2&quot;&gt;&lt;/div&gt;
+      &lt;div class=&quot;gallery__item photo photo--3&quot;&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+
+  &lt;section class=&quot;block&quot;&gt;
+    &lt;h2 class=&quot;title&quot; data-bg=&quot;Партнери&quot;&gt;Партнери Академії&lt;/h2&gt;
+    &lt;div class=&quot;partner&quot;&gt;
+      &lt;div class=&quot;partner__logo&quot;&gt;
+        &lt;span&gt;Luxoft&lt;/span&gt;
+        &lt;small&gt;A DXC Technology Company&lt;/small&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;partner__text&quot;&gt;
+        &lt;h3&gt;Luxoft&lt;/h3&gt;
+        &lt;p&gt;&lt;b&gt;Luxoft&lt;/b&gt; - глобальна технологічна компанія, одна із лідерів на ринку послуг цифрової трансформації та створення програмних продуктів.&lt;/p&gt;
+        &lt;p&gt;Luxoft об&#x27;єднує понад 13 000 спеціалістів із 22 країн світу. Україна є однією з найпотужніших локацій компанії, фахівці працюють в офісах Києва, Одеси і Дніпра.&lt;/p&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/section&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><p class="code-title">flexbox.css</p><pre><code>* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #efefef;
+  color: #222;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px;
+  background: #fff;
+}
+
+.menu a {
+  padding: 8px 12px;
+  background-color: #000;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  background-color: #1565c0;
+}
+
+.city {
+  flex-basis: 220px;
+  padding: 8px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+}
+
+.block {
+  padding: 30px 20px;
+}
+
+.title {
+  position: relative;
+  text-align: center;
+  font-size: 32px;
+  margin: 0 0 30px;
+}
+
+.title::before {
+  content: attr(data-bg);
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -30px;
+  font-size: 80px;
+  color: rgba(255, 255, 255, 0.8);
+  z-index: -1;
+}
+
+.who {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.who__col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  flex: 1 1 0;
+  max-width: 230px;
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+}
+
+.who__text h3 {
+  font-size: 20px;
+  margin-top: 0;
+}
+
+.who__text p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.photo {
+  height: 140px;
+  border-left: 6px solid #1565c0;
+  border-bottom: 6px solid #1565c0;
+  transform: rotate(-2deg);
+}
+
+.photo--1 { background: linear-gradient(135deg, #ff8a65, #ffcc80); }
+.photo--2 { background: linear-gradient(135deg, #d4e157, #9ccc65); }
+.photo--3 { background: linear-gradient(135deg, #90a4ae, #cfd8dc); }
+.photo--4 { background: linear-gradient(135deg, #a1887f, #d7ccc8); }
+
+.gallery {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.gallery__item {
+  flex: 1;
+  height: 250px;
+}
+
+.partner {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.partner__logo {
+  flex: 0 0 45%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  background: #fff;
+  box-shadow: -15px 15px 0 #1565c0;
+  transform: rotate(-3deg);
+  color: #1a3d7c;
+}
+
+.partner__logo span {
+  font-size: 64px;
+}
+
+.partner__text {
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #555;
+}
+
+.partner__text b {
+  color: #26a6c9;
+}
+
+@media (max-width: 900px) {
+  .who {
+    flex-wrap: wrap;
+  }
+
+  .who__col {
+    flex-basis: 40%;
+    max-width: none;
+  }
+
+  .partner {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 560px) {
+  .who__col {
+    flex-basis: 100%;
+  }
+
+  .gallery {
+    flex-direction: column;
+  }
+
+  .title::before {
+    font-size: 48px;
+    top: -15px;
+  }
+}</code></pre></article><article class="part" id="l3s6"><h2>Адаптивна верстка. Медіа-запити</h2><p>Брейкпоінти: десктоп понад 992px, планшет 601-992px, телефон до 600px. Для планшета використано логічний оператор <b>and</b>, для орієнтації екрана <b>orientation: landscape</b> і кома як "або".</p><ul><li><b>Десктоп:</b> 4 картки в ряд, меню в шапці, hero у два стовпці.</li><li><b>Планшет:</b> 2 картки в ряд, hero в один стовпець, менший шрифт.</li><li><b>Телефон:</b> бургер-меню з плавним відкриттям, 1 картка в ряд, списки один під одним.</li></ul><p class="code-title">Метатег viewport</p><pre><code>&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;</code></pre><p class="code-title">Медіа-запити</p><pre><code>/* tablet */
+@media (min-width: 601px) and (max-width: 992px) {
+  html {
+    font-size: 15px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav__list {
+    gap: 1rem;
+  }
+}
+
+/* mobile */
+@media (max-width: 600px) {
+  html {
+    font-size: 14px;
+  }
+
+  .burger {
+    display: flex;
+  }
+
+  .nav {
+    position: absolute;
+    top: 4.5rem;
+    left: 0;
+    width: 100vw;
+    max-height: 0;
+    overflow: hidden;
+    background-color: var(--green);
+    transition: max-height 0.4s ease;
+  }
+
+  .nav.open {
+    max-height: 20rem;
+  }
+
+  .nav--static {
+    position: static;
+    width: auto;
+    max-height: none;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 0;
+    padding: 1rem 5%;
+  }
+
+  .nav__list a {
+    display: block;
+    padding: 0.7rem 0;
+  }
+
+  .hero__inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .lists {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .price-table th,
+  .price-table td {
+    padding: 0.5rem;
+  }
+}
+
+@media (max-width: 600px) and (orientation: landscape), (min-width: 601px) and (max-width: 992px) and (orientation: landscape) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}</code></pre><div class="row"><figure><img src="img/app-tablet.png" alt="Планшет"><figcaption>Планшет</figcaption></figure><figure><img src="img/app-mobile.png" alt="Телефон"><figcaption>Телефон</figcaption></figure></div></article><article class="part" id="l3s7"><h2>Висновки</h2><p>Я доопрацював макет свого сайту і зверстав його адаптивно: шапка з логотипом і меню, сітка карток на grid, підвал з контактами. На малих екранах меню перетворюється на бургер. Зробив фіксовану та гумову верстку таблицями і плаваючими блоками, а також сторінку за варіантом на flexbox. Фіксований макет простіший, але погано виглядає на малих екранах, гумовий розтягується, а адаптивний з медіа-запитами підходить для всіх пристроїв.</p></article></div></section><section class="lab" id="lab4"><nav class="side"><button class="side-btn active" data-target="l4s0">Тема, мета, місце розташування</button><button class="side-btn" data-target="l4s1">Завдання №1</button><button class="side-btn" data-target="l4s2">Завдання №2</button><button class="side-btn" data-target="l4s3">Завдання №3</button><button class="side-btn" data-target="l4s4">Завдання №4</button><button class="side-btn" data-target="l4s5">Завдання №5</button><button class="side-btn" data-target="l4s6">Завдання №6</button><button class="side-btn" data-target="l4s7">Завдання №7</button><button class="side-btn" data-target="l4s8">Завдання №8</button><button class="side-btn" data-target="l4s9">Завдання №9</button><button class="side-btn" data-target="l4s10">Завдання №10. Вікно авторизації</button><button class="side-btn" data-target="l4s11">Висновки</button></nav><div class="content"><article class="part show" id="l4s0"><h2>Тема, мета, місце розташування</h2><h3>Тема</h3><p>Основи JavaScript у HTML-документі. Шаблонні рядки. Керування порядком обчислень. Масиви. Методи масивів. Функції.</p><h3>Мета</h3><p>Придбати практичні навички роботи з конструкціями мови JS, масивами та функціями у js-сценаріях.</p><h3>Місце розташування</h3><ul class='links'><li>Репозиторій власного WEB-застосунку: <a href="https://github.com/merynov-back/IM-41_appWEB-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_appWEB-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка WEB-застосунку: <a href="https://merynov-back.github.io/IM-41_appWEB-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_appWEB-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій звітного HTML-документа: <a href="https://github.com/merynov-back/IM-41_appRECORD-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_appRECORD-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка звітного документа: <a href="https://merynov-back.github.io/IM-41_appRECORD-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_appRECORD-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій самостійних робіт: <a href="https://github.com/merynov-back/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка самостійних робіт: <a href="https://merynov-back.github.io/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій із завданнями JS: <a href="https://github.com/merynov-back/LR_IM-41_Merynov" target="_blank">https://github.com/merynov-back/LR_IM-41_Merynov</a></li><li>Жива сторінка із завданнями JS: <a href="https://merynov-back.github.io/LR_IM-41_Merynov/" target="_blank">https://merynov-back.github.io/LR_IM-41_Merynov/</a></li></ul></article><article class="part" id="l4s1"><h2>Завдання №1</h2><p class="code-title">js/lesson-4.js</p><pre><code>/*
+  ЗАВДАННЯ 1
+  Збережіть введене значення (використати метод prompt()) у змінну value.
+  Вивести це значення у Console, використовуючи шаблонний рядок.
+  Перевірити: введене значення від&#x27;ємне? Додатнє? Дорівнює нулю?
+  Відповідь вивести за допомогою alert().
+  Наприклад: при введенні 80 виведе «Число додатнє»
+*/
+function task1() {
+  const value = prompt(&quot;Введіть число:&quot;);
+  console.log(`Введене значення: ${value}`);
+
+  if (value === null) {
+    alert(&quot;Скасовано&quot;);
+    return;
+  }
+  if (value.trim() === &quot;&quot; || isNaN(Number(value))) {
+    alert(&quot;Це не число&quot;);
+    return;
+  }
+
+  const num = Number(value);
+  if (num &gt; 0) {
+    alert(&quot;Число додатнє&quot;);
+  } else if (num &lt; 0) {
+    alert(&quot;Число від&#x27;ємне&quot;);
+  } else {
+    alert(&quot;Число дорівнює нулю&quot;);
+  }
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">[prompt] Введіть число: -&gt; 80
+Введене значення: 80
+[alert] Число додатнє
+
+
+[prompt] Введіть число: -&gt; -3
+Введене значення: -3
+[alert] Число від&#x27;ємне</pre></article><article class="part" id="l4s2"><h2>Завдання №2</h2><p class="code-title">js/lesson-4.js</p><pre><code>/*
+  ЗАВДАННЯ 2
+  Змінна number може набувати 4 значення: &#x27;1&#x27;, &#x27;2&#x27;, &#x27;3&#x27; або &#x27;4&#x27;
+  (запитуй це значення у користувача через prompt).
+  Якщо вона має значення &#x27;1&#x27;, то у змінну result запишіть &#x27;зима&#x27;,
+  якщо має значення &#x27;2&#x27; - &#x27;весна&#x27; і так далі.
+  Розв&#x27;яжіть завдання через switch-case.
+  Не забудьте про дефолтне значення, на випадок, якщо користувач введе в prompt щось інше.
+  Значення змінної result виведіть в консоль.
+*/
+function task2() {
+  const number = prompt(&quot;Введіть номер пори року (1-4):&quot;);
+  let result;
+
+  switch (number) {
+    case &quot;1&quot;:
+      result = &quot;зима&quot;;
+      break;
+    case &quot;2&quot;:
+      result = &quot;весна&quot;;
+      break;
+    case &quot;3&quot;:
+      result = &quot;літо&quot;;
+      break;
+    case &quot;4&quot;:
+      result = &quot;осінь&quot;;
+      break;
+    default:
+      result = &quot;такої пори року немає&quot;;
+  }
+
+  console.log(`number = ${number}, result = ${result}`);
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">[prompt] Введіть номер пори року (1-4): -&gt; 3
+number = 3, result = літо
+
+
+[prompt] Введіть номер пори року (1-4): -&gt; 7
+number = 7, result = такої пори року немає</pre></article><article class="part" id="l4s3"><h2>Завдання №3</h2><p class="code-title">js/lesson-4.js</p><pre><code>/*
+  ЗАВДАННЯ 3
+  Є Admin та User, з відповідними паролями. (Об&#x27;явити, проініціалізувати)
+  Написати програмний код, який запитуватиме у користувача логін (використати prompt)
+  і виводить результат в консоль браузера, використовуючи шаблонний рядок.
+  Після цього додайте перевірку введеного користувачем значення:
+  - якщо відвідувач вводить &quot;Admin&quot;, то prompt запитує пароль.
+    У випадку вдалої ідентифікації в alert вивести «Hello, Admin»;
+  - якщо нічого не ввели або натиснули Cancel, то вивести в alert рядок &quot;Cancelled&quot;;
+  - в іншому випадку вивести в alert рядок &quot;I don&#x27;t know you&quot;
+  Теж саме виконати з User
+*/
+function task3() {
+  const adminLogin = &quot;Admin&quot;;
+  const adminPassword = &quot;admin123&quot;;
+  const userLogin = &quot;User&quot;;
+  const userPassword = &quot;user123&quot;;
+
+  const login = prompt(&quot;Введіть логін:&quot;);
+  console.log(`Введений логін: ${login}`);
+
+  if (login === null || login === &quot;&quot;) {
+    alert(&quot;Cancelled&quot;);
+    return;
+  }
+
+  if (login === adminLogin || login === userLogin) {
+    const password = prompt(&quot;Введіть пароль:&quot;);
+    console.log(`Введений пароль: ${password}`);
+
+    if (password === null || password === &quot;&quot;) {
+      alert(&quot;Cancelled&quot;);
+    } else if (login === adminLogin &amp;&amp; password === adminPassword) {
+      alert(&quot;Hello, Admin&quot;);
+    } else if (login === userLogin &amp;&amp; password === userPassword) {
+      alert(&quot;Hello, User&quot;);
+    } else {
+      alert(&quot;Wrong password&quot;);
+    }
+  } else {
+    alert(&quot;I don&#x27;t know you&quot;);
+  }
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">[prompt] Введіть логін: -&gt; Admin
+Введений логін: Admin
+[prompt] Введіть пароль: -&gt; admin123
+Введений пароль: admin123
+[alert] Hello, Admin
+
+
+[prompt] Введіть логін: -&gt; Petro
+Введений логін: Petro
+[alert] I don&#x27;t know you
+
+
+[prompt] Введіть логін: -&gt; null
+Введений логін: null
+[alert] Cancelled</pre></article><article class="part" id="l4s4"><h2>Завдання №4</h2><p class="code-title">js/lesson-4.js</p><pre><code>/*
+  ЗАВДАННЯ 4
+  Станція з продажу ремонтних дроїдів.
+  Оголоси функцію makeTransaction, яка очікує два параметри:
+  quantity - кількість замовлених дроїдів, pricePerDroid - вартість одного дроїда.
+  Функція повертає рядок &quot;You ordered &lt;quantity&gt; droids worth &lt;totalPrice&gt; credits!&quot;
+*/
+function makeTransaction(quantity, pricePerDroid) {
+  const totalPrice = quantity * pricePerDroid;
+  return `You ordered ${quantity} droids worth ${totalPrice} credits!`;
+}
+
+function task4() {
+  console.log(makeTransaction(5, 3000));
+  console.log(makeTransaction(3, 1000));
+  console.log(makeTransaction(10, 500));
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">You ordered 5 droids worth 15000 credits!
+You ordered 3 droids worth 3000 credits!
+You ordered 10 droids worth 5000 credits!</pre></article><article class="part" id="l4s5"><h2>Завдання №5</h2><p class="code-title">js/lesson-4.js</p><pre><code>/*
+  ЗАВДАННЯ 5
+  Функція checkForSpam(message) приймає рядок (параметр message), перевіряє його
+  на вміст заборонених слів spam і sale, і повертає результат перевірки.
+  Слова в рядку можуть бути в довільному регістрі, наприклад SPAM або sAlE.
+  - якщо знайдено заборонене слово, функція повертає true
+  - якщо заборонених слів немає, функція повертає false
+*/
+function checkForSpam(message) {
+  const text = message.toLowerCase();
+  return text.includes(&quot;spam&quot;) || text.includes(&quot;sale&quot;);
+}
+
+function task5() {
+  console.log(checkForSpam(&quot;Latest technology news&quot;));
+  console.log(checkForSpam(&quot;JavaScript weekly newsletter&quot;));
+  console.log(checkForSpam(&quot;Get best sale offers now!&quot;));
+  console.log(checkForSpam(&quot;Amazing SalE, only tonight!&quot;));
+  console.log(checkForSpam(&quot;Trust me, this is not a spam message&quot;));
+  console.log(checkForSpam(&quot;[SPAM] How to earn fast money?&quot;));
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">false
+false
+true
+true
+true
+true</pre></article><article class="part" id="l4s6"><h2>Завдання №6</h2><p class="code-title">js/lesson-4.js</p><pre><code>/*
+  ЗАВДАННЯ 6
+  Напиши функцію filterArray(numbers, value), яка приймає масив чисел (numbers)
+  та значення (value). Функція повертає новий масив лише тих чисел з numbers,
+  які більші за value.
+  Усередині функції: створи порожній масив, використай цикл для ітерації,
+  умовний оператор if для перевірки і додавання до масиву.
+*/
+function filterArray(numbers, value) {
+  const result = [];
+  for (let i = 0; i &lt; numbers.length; i++) {
+    if (numbers[i] &gt; value) {
+      result.push(numbers[i]);
+    }
+  }
+  return result;
+}
+
+function task6() {
+  console.log(filterArray([1, 2, 3, 4, 5], 3));
+  console.log(filterArray([12, 24, 8, 41, 76], 38));
+  console.log(filterArray([12, 24, 8, 41, 76], 20));
+  console.log(filterArray([1, 2, 3], 10));
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">[ 4, 5 ]
+[ 41, 76 ]
+[ 24, 41, 76 ]
+[]</pre></article><article class="part" id="l4s7"><h2>Завдання №7</h2><p class="code-title">js/lesson-4.js</p><pre><code>/*
+  ЗАВДАННЯ 7 (варіант 1)
+  1. Створити одновимірний масив, кількість елементів якого задана користувачем.
+     Знайти максимальний серед парних елементів та мінімальний серед елементів з парними індексами.
+     В масиві поміняти місцями знайдені максимальний та мінімальний елементи,
+     надрукувати вхідний та вихідний масиви. Застосувати функції
+  2. Виконати сортування вихідного масиву за зростанням методом вставки. Застосувати функції
+*/
+function createArray(size) {
+  const arr = [];
+  for (let i = 0; i &lt; size; i++) {
+    arr.push(Math.floor(Math.random() * 100) - 20);
+  }
+  return arr;
+}
+
+function maxEvenIndex(arr) {
+  let index = -1;
+  for (let i = 0; i &lt; arr.length; i++) {
+    if (arr[i] % 2 === 0 &amp;&amp; (index === -1 || arr[i] &gt; arr[index])) {
+      index = i;
+    }
+  }
+  return index;
+}
+
+function minOnEvenPositions(arr) {
+  let index = 0;
+  for (let i = 0; i &lt; arr.length; i += 2) {
+    if (arr[i] &lt; arr[index]) {
+      index = i;
+    }
+  }
+  return index;
+}
+
+function swap(arr, i, j) {
+  const copy = [...arr];
+  const temp = copy[i];
+  copy[i] = copy[j];
+  copy[j] = temp;
+  return copy;
+}
+
+function insertionSort(arr) {
+  const a = [...arr];
+  for (let i = 1; i &lt; a.length; i++) {
+    const current = a[i];
+    let j = i - 1;
+    while (j &gt;= 0 &amp;&amp; a[j] &gt; current) {
+      a[j + 1] = a[j];
+      j--;
+    }
+    a[j + 1] = current;
+  }
+  return a;
+}
+
+function task7() {
+  const size = Number(prompt(&quot;Кількість елементів масиву:&quot;, &quot;10&quot;));
+  if (!Number.isInteger(size) || size &lt;= 0) {
+    alert(&quot;Потрібно ввести ціле додатнє число&quot;);
+    return;
+  }
+
+  const input = createArray(size);
+  console.log(`Вхідний масив: [${input.join(&quot;, &quot;)}]`);
+
+  const maxIdx = maxEvenIndex(input);
+  const minIdx = minOnEvenPositions(input);
+
+  if (maxIdx === -1) {
+    console.log(&quot;Парних елементів немає, міняти нічого&quot;);
+    return;
+  }
+
+  console.log(`Максимальний парний елемент: ${input[maxIdx]} (індекс ${maxIdx})`);
+  console.log(`Мінімальний серед парних індексів: ${input[minIdx]} (індекс ${minIdx})`);
+
+  const output = swap(input, maxIdx, minIdx);
+  console.log(`Вихідний масив: [${output.join(&quot;, &quot;)}]`);
+  console.log(`Відсортований вставкою: [${insertionSort(output).join(&quot;, &quot;)}]`);
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">[prompt] Кількість елементів масиву: -&gt; 8
+Вхідний масив: [9, 49, 33, 4, 19, 3, 66, 39]
+Максимальний парний елемент: 66 (індекс 6)
+Мінімальний серед парних індексів: 9 (індекс 0)
+Вихідний масив: [66, 49, 33, 4, 19, 3, 9, 39]
+Відсортований вставкою: [3, 4, 9, 19, 33, 39, 49, 66]</pre></article><article class="part" id="l4s8"><h2>Завдання №8</h2><p class="code-title">js/lesson-4.js</p><pre><code>/*
+  ЗАВДАННЯ 8
+  Є двовимірний масив додатніх і від&#x27;ємних чисел (об&#x27;явити, проініціалізувати
+  генератором випадкових чисел). Вивести у Console браузера.
+  Створити два масива: масив додатніх чисел і масив від&#x27;ємних чисел.
+  Третій елемент у додатньому масиві заміни на від&#x27;ємне значення,
+  яке буде введено за допомогою prompt. Вивести у Console браузера.
+*/
+function task8() {
+  const matrix = [];
+  for (let i = 0; i &lt; 4; i++) {
+    const row = [];
+    for (let j = 0; j &lt; 5; j++) {
+      row.push(Math.floor(Math.random() * 41) - 20);
+    }
+    matrix.push(row);
+  }
+  console.table(matrix);
+
+  const positive = [];
+  const negative = [];
+  for (const row of matrix) {
+    for (const item of row) {
+      if (item &gt; 0) positive.push(item);
+      if (item &lt; 0) negative.push(item);
+    }
+  }
+  console.log(&quot;Додатні:&quot;, positive);
+  console.log(&quot;Від&#x27;ємні:&quot;, negative);
+
+  const newValue = Number(prompt(&quot;Введіть від&#x27;ємне число:&quot;, &quot;-5&quot;));
+  if (newValue &gt;= 0 || isNaN(newValue)) {
+    console.log(&quot;Число не від&#x27;ємне, заміну не виконано&quot;);
+    return;
+  }
+  if (positive.length &lt; 3) {
+    console.log(&quot;У масиві менше трьох додатніх чисел&quot;);
+    return;
+  }
+  positive[2] = newValue;
+  console.log(&quot;Додатні після заміни:&quot;, positive);
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">┌─────────┬────┬────┬─────┬─────┬─────┐
+│ (index) │ 0  │ 1  │ 2   │ 3   │ 4   │
+├─────────┼────┼────┼─────┼─────┼─────┤
+│ 0       │ 0  │ 18 │ -15 │ 19  │ -15 │
+│ 1       │ 19 │ 5  │ 1   │ -11 │ -8  │
+│ 2       │ 18 │ 15 │ -3  │ 8   │ -13 │
+│ 3       │ 7  │ -3 │ -15 │ -13 │ 6   │
+└─────────┴────┴────┴─────┴─────┴─────┘
+Додатні: [
+  18, 19, 19, 5, 1,
+  18, 15,  8, 7, 6
+]
+Від&#x27;ємні: [
+  -15, -15, -11,  -8,
+   -3, -13,  -3, -15,
+  -13
+]
+[prompt] Введіть від&#x27;ємне число: -&gt; -5
+Додатні після заміни: [
+  18, 19, -5, 5, 1,
+  18, 15,  8, 7, 6
+]</pre></article><article class="part" id="l4s9"><h2>Завдання №9</h2><p class="code-title">task9.html</p><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;uk&quot;&gt;
+&lt;head&gt;
+  &lt;meta charset=&quot;UTF-8&quot;&gt;
+  &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+  &lt;title&gt;ЛР4 Завдання 9 - валідація форми&lt;/title&gt;
+  &lt;link rel=&quot;stylesheet&quot; href=&quot;style.css&quot;&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class=&quot;wrap&quot;&gt;
+    &lt;a href=&quot;index.html&quot;&gt;&amp;larr; Назад&lt;/a&gt;
+    &lt;h1&gt;Реєстрація користувача&lt;/h1&gt;
+    &lt;p&gt;Поля з * обов&#x27;язкові&lt;/p&gt;
+
+    &lt;form id=&quot;regForm&quot; class=&quot;reg-form&quot; novalidate&gt;
+      &lt;label for=&quot;login&quot;&gt;Логін *&lt;/label&gt;
+      &lt;input type=&quot;text&quot; id=&quot;login&quot;&gt;
+      &lt;span class=&quot;error&quot; data-for=&quot;login&quot;&gt;&lt;/span&gt;
+
+      &lt;label for=&quot;age&quot;&gt;Вік (ціле число) *&lt;/label&gt;
+      &lt;input type=&quot;text&quot; id=&quot;age&quot;&gt;
+      &lt;span class=&quot;error&quot; data-for=&quot;age&quot;&gt;&lt;/span&gt;
+
+      &lt;label for=&quot;height&quot;&gt;Зріст, м (дійсне число)&lt;/label&gt;
+      &lt;input type=&quot;text&quot; id=&quot;height&quot; placeholder=&quot;1.75&quot;&gt;
+      &lt;span class=&quot;error&quot; data-for=&quot;height&quot;&gt;&lt;/span&gt;
+
+      &lt;label for=&quot;birth&quot;&gt;Дата народження (DD.MM.YYYY) *&lt;/label&gt;
+      &lt;input type=&quot;text&quot; id=&quot;birth&quot; placeholder=&quot;01.09.2005&quot;&gt;
+      &lt;span class=&quot;error&quot; data-for=&quot;birth&quot;&gt;&lt;/span&gt;
+
+      &lt;label for=&quot;pass&quot;&gt;Пароль *&lt;/label&gt;
+      &lt;input type=&quot;password&quot; id=&quot;pass&quot;&gt;
+      &lt;span class=&quot;error&quot; data-for=&quot;pass&quot;&gt;&lt;/span&gt;
+
+      &lt;label for=&quot;pass2&quot;&gt;Повторіть пароль *&lt;/label&gt;
+      &lt;input type=&quot;password&quot; id=&quot;pass2&quot;&gt;
+      &lt;span class=&quot;error&quot; data-for=&quot;pass2&quot;&gt;&lt;/span&gt;
+
+      &lt;button type=&quot;submit&quot;&gt;Зареєструватися&lt;/button&gt;
+      &lt;p id=&quot;result&quot;&gt;&lt;/p&gt;
+    &lt;/form&gt;
+  &lt;/div&gt;
+  &lt;script src=&quot;js/task9.js&quot;&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre><p class="code-title">js/task9.js</p><pre><code>/*
+  ЛР №4, ЗАВДАННЯ 9, варіант 1
+  Валідація HTML-форми реєстрації користувача.
+  Забезпечити перевірку елементів HTML-форми таких видів: ціле число, дійсне число,
+  дата у форматі DD.MM.YYYY, однаковість даних у полях введення паролю
+  (основне та перевірочне). Крім того, забезпечити перевірку введення
+  обов&#x27;язкових полів, помічених (*).
+*/
+
+const form = document.getElementById(&quot;regForm&quot;);
+const result = document.getElementById(&quot;result&quot;);
+
+function isInteger(value) {
+  return /^-?\d+$/.test(value);
+}
+
+function isFloat(value) {
+  return /^-?\d+([.,]\d+)?$/.test(value);
+}
+
+function isDate(value) {
+  if (!/^\d{2}\.\d{2}\.\d{4}$/.test(value)) return false;
+
+  const [day, month, year] = value.split(&quot;.&quot;).map(Number);
+  const date = new Date(year, month - 1, day);
+  return (
+    date.getFullYear() === year &amp;&amp;
+    date.getMonth() === month - 1 &amp;&amp;
+    date.getDate() === day
+  );
+}
+
+function showError(id, text) {
+  document.querySelector(`.error[data-for=&quot;${id}&quot;]`).textContent = text;
+  document.getElementById(id).classList.toggle(&quot;invalid&quot;, text !== &quot;&quot;);
+}
+
+form.addEventListener(&quot;submit&quot;, (e) =&gt; {
+  e.preventDefault();
+
+  const login = document.getElementById(&quot;login&quot;).value.trim();
+  const age = document.getElementById(&quot;age&quot;).value.trim();
+  const height = document.getElementById(&quot;height&quot;).value.trim();
+  const birth = document.getElementById(&quot;birth&quot;).value.trim();
+  const pass = document.getElementById(&quot;pass&quot;).value;
+  const pass2 = document.getElementById(&quot;pass2&quot;).value;
+
+  let ok = true;
+
+  if (login === &quot;&quot;) {
+    showError(&quot;login&quot;, &quot;Обов&#x27;язкове поле&quot;);
+    ok = false;
+  } else {
+    showError(&quot;login&quot;, &quot;&quot;);
+  }
+
+  if (age === &quot;&quot;) {
+    showError(&quot;age&quot;, &quot;Обов&#x27;язкове поле&quot;);
+    ok = false;
+  } else if (!isInteger(age)) {
+    showError(&quot;age&quot;, &quot;Потрібно ціле число&quot;);
+    ok = false;
+  } else if (Number(age) &lt; 1 || Number(age) &gt; 120) {
+    showError(&quot;age&quot;, &quot;Вік має бути від 1 до 120&quot;);
+    ok = false;
+  } else {
+    showError(&quot;age&quot;, &quot;&quot;);
+  }
+
+  if (height !== &quot;&quot; &amp;&amp; !isFloat(height)) {
+    showError(&quot;height&quot;, &quot;Потрібно дійсне число, наприклад 1.75&quot;);
+    ok = false;
+  } else {
+    showError(&quot;height&quot;, &quot;&quot;);
+  }
+
+  if (birth === &quot;&quot;) {
+    showError(&quot;birth&quot;, &quot;Обов&#x27;язкове поле&quot;);
+    ok = false;
+  } else if (!isDate(birth)) {
+    showError(&quot;birth&quot;, &quot;Дата має бути у форматі DD.MM.YYYY&quot;);
+    ok = false;
+  } else {
+    showError(&quot;birth&quot;, &quot;&quot;);
+  }
+
+  if (pass === &quot;&quot;) {
+    showError(&quot;pass&quot;, &quot;Обов&#x27;язкове поле&quot;);
+    ok = false;
+  } else {
+    showError(&quot;pass&quot;, &quot;&quot;);
+  }
+
+  if (pass2 === &quot;&quot;) {
+    showError(&quot;pass2&quot;, &quot;Обов&#x27;язкове поле&quot;);
+    ok = false;
+  } else if (pass !== pass2) {
+    showError(&quot;pass2&quot;, &quot;Паролі не співпадають&quot;);
+    ok = false;
+  } else {
+    showError(&quot;pass2&quot;, &quot;&quot;);
+  }
+
+  if (ok) {
+    result.textContent = `Користувача ${login} зареєстровано`;
+    console.log({ login, age: Number(age), height, birth });
+    form.reset();
+  } else {
+    result.textContent = &quot;&quot;;
+  }
+});</code></pre><figure><img src="img/task9.png" alt="Форма реєстрації"><figcaption>Форма реєстрації</figcaption></figure></article><article class="part" id="l4s10"><h2>Завдання №10. Вікно авторизації</h2><p>У власному застосунку додано вікно входу з перевіркою email і пароля (кнопка "Увійти" в меню).</p><p class="code-title">index.html</p><pre><code>&lt;div class=&quot;modal&quot; id=&quot;loginModal&quot;&gt;
+    &lt;div class=&quot;modal__box&quot;&gt;
+      &lt;button class=&quot;modal__close&quot; id=&quot;closeModal&quot;&gt;&amp;times;&lt;/button&gt;
+      &lt;h2&gt;Вхід&lt;/h2&gt;
+      &lt;form id=&quot;loginForm&quot; novalidate&gt;
+        &lt;label for=&quot;email&quot;&gt;Email&lt;/label&gt;
+        &lt;input type=&quot;email&quot; id=&quot;email&quot; placeholder=&quot;example@gmail.com&quot;&gt;
+        &lt;span class=&quot;error&quot; id=&quot;emailError&quot;&gt;&lt;/span&gt;
+
+        &lt;label for=&quot;password&quot;&gt;Пароль&lt;/label&gt;
+        &lt;input type=&quot;password&quot; id=&quot;password&quot; placeholder=&quot;мінімум 6 символів&quot;&gt;
+        &lt;span class=&quot;error&quot; id=&quot;passError&quot;&gt;&lt;/span&gt;
+
+        &lt;button type=&quot;submit&quot; class=&quot;btn&quot;&gt;Увійти&lt;/button&gt;
+        &lt;p class=&quot;success&quot; id=&quot;loginOk&quot;&gt;&lt;/p&gt;
+      &lt;/form&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;</code></pre><p class="code-title">js/main.js</p><pre><code>// login window (LR4 task 10)
+const modal = document.getElementById(&quot;loginModal&quot;);
+const loginForm = document.getElementById(&quot;loginForm&quot;);
+const emailInput = document.getElementById(&quot;email&quot;);
+const passInput = document.getElementById(&quot;password&quot;);
+const emailError = document.getElementById(&quot;emailError&quot;);
+const passError = document.getElementById(&quot;passError&quot;);
+const loginOk = document.getElementById(&quot;loginOk&quot;);
+
+document.getElementById(&quot;loginBtn&quot;).addEventListener(&quot;click&quot;, (e) =&gt; {
+  e.preventDefault();
+  modal.classList.add(&quot;open&quot;);
+});
+
+if (location.hash === &quot;#login&quot;) {
+  modal.classList.add(&quot;open&quot;);
+}
+
+document.getElementById(&quot;closeModal&quot;).addEventListener(&quot;click&quot;, () =&gt; {
+  modal.classList.remove(&quot;open&quot;);
+});
+
+modal.addEventListener(&quot;click&quot;, (e) =&gt; {
+  if (e.target === modal) modal.classList.remove(&quot;open&quot;);
+});
+
+function checkEmail(value) {
+  const re = /^[\w.-]+@[\w-]+\.[a-z]{2,}$/i;
+  if (value === &quot;&quot;) return &quot;Введіть email&quot;;
+  if (!re.test(value)) return &quot;Некоректний email&quot;;
+  return &quot;&quot;;
+}
+
+function checkPassword(value) {
+  if (value === &quot;&quot;) return &quot;Введіть пароль&quot;;
+  if (value.length &lt; 6) return &quot;Пароль має бути не менше 6 символів&quot;;
+  if (!/\d/.test(value)) return &quot;Пароль має містити хоча б одну цифру&quot;;
+  return &quot;&quot;;
+}
+
+loginForm.addEventListener(&quot;submit&quot;, (e) =&gt; {
+  e.preventDefault();
+  const emailMsg = checkEmail(emailInput.value.trim());
+  const passMsg = checkPassword(passInput.value);
+
+  emailError.textContent = emailMsg;
+  passError.textContent = passMsg;
+  loginOk.textContent = &quot;&quot;;
+
+  if (emailMsg === &quot;&quot; &amp;&amp; passMsg === &quot;&quot;) {
+    loginOk.textContent = `Вітаємо, ${emailInput.value.split(&quot;@&quot;)[0]}!`;
+    loginForm.reset();
+  }
+});</code></pre><figure><img src="img/login.png" alt="Вікно авторизації"><figcaption>Вікно авторизації</figcaption></figure></article><article class="part" id="l4s11"><h2>Висновки</h2><p>Я створив репозиторій із завданнями з JS, підключив файл lesson-4.js до index.html. Попрацював з prompt, alert і console, шаблонними рядками, умовами if та switch, циклами, масивами і функціями. Реалізував сортування вставкою, роботу з двовимірним масивом, валідацію форми реєстрації та вікно авторизації у власному застосунку.</p></article></div></section><section class="lab" id="lab5"><nav class="side"><button class="side-btn active" data-target="l5s0">Тема, мета, місце розташування</button><button class="side-btn" data-target="l5s1">Завдання №1. Об'єкт (завдання 1, 9)</button><button class="side-btn" data-target="l5s2">Завдання №1. Методи об'єкта (завдання 1, 8)</button><button class="side-btn" data-target="l5s3">Завдання №1. Масив об'єктів (завдання 1, 7)</button><button class="side-btn" data-target="l5s4">Завдання №1. Деструктуризація об'єктів (завдання 1, 5, 10)</button><button class="side-btn" data-target="l5s5">Завдання №1. Callback-функції (завдання 1, 7)</button><button class="side-btn" data-target="l5s6">Завдання №1. Стрілочні функції (завдання 1, 10)</button><button class="side-btn" data-target="l5s7">Завдання №1. Стрілочні функції як колбеки (завдання 1, 6, 9)</button><button class="side-btn" data-target="l5s8">Завдання №1. Перебираючі методи масиву (завдання 1, 5, 8)</button><button class="side-btn" data-target="l5s9">Завдання №2</button><button class="side-btn" data-target="l5s10">Сторінка із завданнями</button><button class="side-btn" data-target="l5s11">Висновки</button></nav><div class="content"><article class="part show" id="l5s0"><h2>Тема, мета, місце розташування</h2><h3>Тема</h3><p>Об'єкт. Методи об'єкта. Масив об'єктів. Деструктуризація об'єктів. Callback. Стрілочні функції. Стрілочні функції як колбеки. Перебираючі методи масиву.</p><h3>Мета</h3><p>Придбати практичні навички роботи з об'єктами, методами об'єктів, масивами об'єктів, деструктуризацією, callback-функціями, стрілочними функціями та перебираючими методами масиву.</p><h3>Місце розташування</h3><ul class='links'><li>Репозиторій власного WEB-застосунку: <a href="https://github.com/merynov-back/IM-41_appWEB-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_appWEB-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка WEB-застосунку: <a href="https://merynov-back.github.io/IM-41_appWEB-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_appWEB-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій звітного HTML-документа: <a href="https://github.com/merynov-back/IM-41_appRECORD-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_appRECORD-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка звітного документа: <a href="https://merynov-back.github.io/IM-41_appRECORD-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_appRECORD-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій самостійних робіт: <a href="https://github.com/merynov-back/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026" target="_blank">https://github.com/merynov-back/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026</a></li><li>Жива сторінка самостійних робіт: <a href="https://merynov-back.github.io/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026/" target="_blank">https://merynov-back.github.io/IM-41_INDEPENDENT-MerynovDmytro-FIOT-2026/</a></li><li>Репозиторій із завданнями JS: <a href="https://github.com/merynov-back/LR_IM-41_Merynov" target="_blank">https://github.com/merynov-back/LR_IM-41_Merynov</a></li><li>Жива сторінка із завданнями JS: <a href="https://merynov-back.github.io/LR_IM-41_Merynov/" target="_blank">https://merynov-back.github.io/LR_IM-41_Merynov/</a></li></ul></article><article class="part" id="l5s1"><h2>Завдання №1. Об'єкт (завдання 1, 9)</h2><p class="code-title">js/lesson-5.js</p><pre><code>// ---------- 1. Об&#x27;єкт (завдання 1, 9) ----------
+
+/*
+  Завдання 1. Створення об&#x27;єкта студента
+  Створіть об&#x27;єкт student, який містить такі властивості: firstName, lastName, age,
+  specialty, course. Заповніть властивості відповідними значеннями. Виведіть об&#x27;єкт у консоль.
+*/
+function objectTask1() {
+  const student = {
+    firstName: &quot;Дмитро&quot;,
+    lastName: &quot;Меринов&quot;,
+    age: 20,
+    specialty: &quot;Інженерія програмного забезпечення&quot;,
+    course: 3,
+  };
+  console.log(student);
+}
+
+/*
+  Завдання 9. Вкладені об&#x27;єкти
+  Створіть об&#x27;єкт user, який містить інформацію про користувача: ім&#x27;я, прізвище, вік
+  та вкладений об&#x27;єкт address. Об&#x27;єкт address повинен містити місто, вулицю, номер будинку
+  та поштовий індекс. Виведіть у консоль місто та вулицю проживання користувача.
+*/
+function objectTask9() {
+  const user = {
+    firstName: &quot;Олена&quot;,
+    lastName: &quot;Коваль&quot;,
+    age: 25,
+    address: {
+      city: &quot;Київ&quot;,
+      street: &quot;Політехнічна&quot;,
+      house: 14,
+      zip: &quot;03056&quot;,
+    },
+  };
+  console.log(`Місто: ${user.address.city}, вулиця: ${user.address.street}`);
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">{
+  firstName: &#x27;Дмитро&#x27;,
+  lastName: &#x27;Меринов&#x27;,
+  age: 20,
+  specialty: &#x27;Інженерія програмного забезпечення&#x27;,
+  course: 3
+}
+
+
+Місто: Київ, вулиця: Політехнічна</pre></article><article class="part" id="l5s2"><h2>Завдання №1. Методи об'єкта (завдання 1, 8)</h2><p class="code-title">js/lesson-5.js</p><pre><code>// ---------- 2. Методи об&#x27;єкта (завдання 1, 8) ----------
+
+/*
+  Завдання 1. Отримання ключів об&#x27;єкта
+  Створіть об&#x27;єкт student із властивостями name, age, specialty, course, group.
+  Використовуючи метод Object.keys(), отримайте масив назв усіх властивостей об&#x27;єкта.
+  Виведіть отриманий масив у консоль.
+*/
+function methodsTask1() {
+  const student = {
+    name: &quot;Дмитро&quot;,
+    age: 20,
+    specialty: &quot;121&quot;,
+    course: 3,
+    group: &quot;ІМ-41&quot;,
+  };
+  const keys = Object.keys(student);
+  console.log(keys);
+}
+
+/*
+  Завдання 8. Створення копії об&#x27;єкта
+  Створіть об&#x27;єкт product із властивостями name, price, category. Створіть його
+  поверхневу копію за допомогою Object.assign(). Змініть значення властивості price
+  у копії. Перевірте, чи змінився початковий об&#x27;єкт.
+*/
+function methodsTask8() {
+  const product = { name: &quot;Навушники&quot;, price: 1200, category: &quot;Аудіо&quot; };
+  const copy = Object.assign({}, product);
+  copy.price = 999;
+
+  console.log(&quot;Оригінал:&quot;, product);
+  console.log(&quot;Копія:&quot;, copy);
+  console.log(`Ціна в оригіналі змінилась? ${product.price !== 1200}`);
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">[ &#x27;name&#x27;, &#x27;age&#x27;, &#x27;specialty&#x27;, &#x27;course&#x27;, &#x27;group&#x27; ]
+
+
+Оригінал: { name: &#x27;Навушники&#x27;, price: 1200, category: &#x27;Аудіо&#x27; }
+Копія: { name: &#x27;Навушники&#x27;, price: 999, category: &#x27;Аудіо&#x27; }
+Ціна в оригіналі змінилась? false</pre></article><article class="part" id="l5s3"><h2>Завдання №1. Масив об'єктів (завдання 1, 7)</h2><p class="code-title">js/lesson-5.js</p><pre><code>// ---------- 3. Масив об&#x27;єктів (завдання 1, 7) ----------
+
+/*
+  Завдання 1. Створення масиву студентів
+  Створіть масив students, який містить три об&#x27;єкти студентів. Кожен об&#x27;єкт повинен
+  мати властивості id, name, age, group. Виведіть увесь масив у консоль.
+*/
+function arrayTask1() {
+  const students = [
+    { id: 1, name: &quot;Дмитро&quot;, age: 20, group: &quot;ІМ-41&quot; },
+    { id: 2, name: &quot;Анна&quot;, age: 19, group: &quot;ІМ-41&quot; },
+    { id: 3, name: &quot;Максим&quot;, age: 21, group: &quot;ІМ-42&quot; },
+  ];
+  console.log(students);
+}
+
+/*
+  Завдання 7. Видалення об&#x27;єкта за ідентифікатором
+  Створіть масив товарів із властивостями id, name, price. За допомогою циклу знайдіть
+  індекс товару з указаним id. Видаліть відповідний об&#x27;єкт за допомогою методу splice().
+  Виведіть оновлений масив.
+*/
+function arrayTask7() {
+  const products = [
+    { id: 1, name: &quot;Клавіатура&quot;, price: 900 },
+    { id: 2, name: &quot;Миша&quot;, price: 450 },
+    { id: 3, name: &quot;Монітор&quot;, price: 5200 },
+    { id: 4, name: &quot;Килимок&quot;, price: 200 },
+  ];
+  const idToDelete = 3;
+
+  let index = -1;
+  for (let i = 0; i &lt; products.length; i++) {
+    if (products[i].id === idToDelete) {
+      index = i;
+      break;
+    }
+  }
+
+  if (index !== -1) {
+    products.splice(index, 1);
+  }
+  console.log(`Після видалення товару з id ${idToDelete}:`, products);
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">[
+  { id: 1, name: &#x27;Дмитро&#x27;, age: 20, group: &#x27;ІМ-41&#x27; },
+  { id: 2, name: &#x27;Анна&#x27;, age: 19, group: &#x27;ІМ-41&#x27; },
+  { id: 3, name: &#x27;Максим&#x27;, age: 21, group: &#x27;ІМ-42&#x27; }
+]
+
+
+Після видалення товару з id 3: [
+  { id: 1, name: &#x27;Клавіатура&#x27;, price: 900 },
+  { id: 2, name: &#x27;Миша&#x27;, price: 450 },
+  { id: 4, name: &#x27;Килимок&#x27;, price: 200 }
+]</pre></article><article class="part" id="l5s4"><h2>Завдання №1. Деструктуризація об'єктів (завдання 1, 5, 10)</h2><p class="code-title">js/lesson-5.js</p><pre><code>// ---------- 4. Деструктуризація об&#x27;єктів (завдання 1, 5, 10) ----------
+
+/*
+  Завдання 1. Базова деструктуризація об&#x27;єкта
+  Створіть об&#x27;єкт student із властивостями name, age, group, course. Використовуючи
+  деструктуризацію, створіть окремі змінні для отримання значень цих властивостей.
+  Виведіть змінні в консоль.
+*/
+function destructTask1() {
+  const student = { name: &quot;Дмитро&quot;, age: 20, group: &quot;ІМ-41&quot;, course: 3 };
+  const { name, age, group, course } = student;
+  console.log(name, age, group, course);
+}
+
+/*
+  Завдання 5. Отримання решти властивостей об&#x27;єкта
+  Створіть об&#x27;єкт student із властивостями name, age, group, email, phone, course.
+  За допомогою деструктуризації отримайте значення name та group, а оператор rest (...)
+  використайте для збереження решти властивостей в окремий об&#x27;єкт. Виведіть усі результати.
+*/
+function destructTask5() {
+  const student = {
+    name: &quot;Анна&quot;,
+    age: 19,
+    group: &quot;ІМ-41&quot;,
+    email: &quot;anna@gmail.com&quot;,
+    phone: &quot;+380501112233&quot;,
+    course: 3,
+  };
+  const { name, group, ...rest } = student;
+  console.log(name);
+  console.log(group);
+  console.log(rest);
+}
+
+/*
+  Завдання 10. Опрацювання об&#x27;єкта відповіді сервера
+  Створіть об&#x27;єкт response, який імітує відповідь сервера та містить вкладені дані
+  користувача: data.user.name, data.user.email, data.user.address.city, а також
+  властивість status. Використовуючи вкладену деструктуризацію та перейменування
+  властивостей, отримайте ім&#x27;я, електронну пошту, місто та статус відповіді.
+*/
+function destructTask10() {
+  const response = {
+    status: 200,
+    data: {
+      user: {
+        name: &quot;Олег&quot;,
+        email: &quot;oleg@ukr.net&quot;,
+        address: { city: &quot;Львів&quot; },
+      },
+    },
+  };
+
+  const {
+    status: responseStatus,
+    data: {
+      user: {
+        name: userName,
+        email: userEmail,
+        address: { city: userCity },
+      },
+    },
+  } = response;
+
+  console.log(`Статус: ${responseStatus}`);
+  console.log(`Ім&#x27;я: ${userName}, email: ${userEmail}, місто: ${userCity}`);
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">Дмитро 20 ІМ-41 3
+
+
+Анна
+ІМ-41
+{ age: 19, email: &#x27;anna@gmail.com&#x27;, phone: &#x27;+380501112233&#x27;, course: 3 }
+
+
+Статус: 200
+Ім&#x27;я: Олег, email: oleg@ukr.net, місто: Львів</pre></article><article class="part" id="l5s5"><h2>Завдання №1. Callback-функції (завдання 1, 7)</h2><p class="code-title">js/lesson-5.js</p><pre><code>// ---------- 5. Callback-функції (завдання 1, 7) ----------
+
+/*
+  Завдання 1. Функція як аргумент іншої функції
+  Створіть функцію processValue(), яка приймає два параметри: числове значення та функцію
+  зворотного виклику. Усередині processValue() передайте отримане число у функцію зворотного
+  виклику. Створіть окрему функцію, яка множить число на 2, та передайте її як аргумент.
+*/
+function processValue(value, callback) {
+  return callback(value);
+}
+
+function double(number) {
+  return number * 2;
+}
+
+function callbackTask1() {
+  console.log(processValue(7, double));
+  console.log(processValue(25, double));
+}
+
+/*
+  Завдання 7. Відкладене виконання повідомлення
+  Створіть функцію showMessage(), яка приймає текст повідомлення та функцію зворотного
+  виклику. Використовуючи setTimeout(), організуйте виклик callback через 3 секунди.
+  Передайте функцію, яка виводить повідомлення в консоль.
+*/
+function showMessage(text, callback) {
+  setTimeout(function () {
+    callback(text);
+  }, 3000);
+}
+
+function printMessage(text) {
+  console.log(`Повідомлення: ${text}`);
+}
+
+function callbackTask7() {
+  console.log(&quot;Чекаємо 3 секунди...&quot;);
+  showMessage(&quot;Минуло 3 секунди&quot;, printMessage);
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">14
+50
+
+
+Чекаємо 3 секунди...
+
+
+(через 3 секунди)
+Повідомлення: Минуло 3 секунди</pre></article><article class="part" id="l5s6"><h2>Завдання №1. Стрілочні функції (завдання 1, 10)</h2><p class="code-title">js/lesson-5.js</p><pre><code>// ---------- 6. Стрілочні функції (завдання 1, 10) ----------
+
+/*
+  Завдання 1. Перетворення звичайної функції на стрілочну
+  Створіть звичайну функцію greeting(), яка приймає ім&#x27;я користувача та повертає
+  привітання. Перепишіть цю функцію у вигляді стрілочної функції. Порівняйте обидва
+  варіанти та перевірте результат.
+*/
+function greeting(name) {
+  return `Привіт, ${name}!`;
+}
+
+const greetingArrow = (name) =&gt; `Привіт, ${name}!`;
+
+function arrowTask1() {
+  console.log(greeting(&quot;Дмитро&quot;));
+  console.log(greetingArrow(&quot;Дмитро&quot;));
+  console.log(`Результати однакові: ${greeting(&quot;Дмитро&quot;) === greetingArrow(&quot;Дмитро&quot;)}`);
+}
+
+/*
+  Завдання 10. Стрілочні функції та контекст this
+  Створіть об&#x27;єкт car із властивістю brand та методом getInfo(), оголошеним за допомогою
+  звичайного синтаксису методу об&#x27;єкта. Метод повинен повертати значення this.brand.
+  Додатково створіть стрілочну функцію showBrand, яка отримує марку автомобіля через
+  параметр і повертає повідомлення з нею. Порівняйте результати та з&#x27;ясуйте, чому
+  стрілочна функція не має власного контексту this.
+*/
+function arrowTask10() {
+  const car = {
+    brand: &quot;Toyota&quot;,
+    getInfo() {
+      return this.brand;
+    },
+    getInfoArrow: () =&gt; this.brand,
+  };
+
+  const showBrand = (brand) =&gt; `Марка автомобіля: ${brand}`;
+
+  console.log(car.getInfo());
+  console.log(showBrand(car.brand));
+  console.log(car.getInfoArrow());
+  // стрілочна функція бере this з зовнішнього оточення, а не з об&#x27;єкта car, тому тут undefined
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">Привіт, Дмитро!
+Привіт, Дмитро!
+Результати однакові: true
+
+
+Toyota
+Марка автомобіля: Toyota
+undefined</pre></article><article class="part" id="l5s7"><h2>Завдання №1. Стрілочні функції як колбеки (завдання 1, 6, 9)</h2><p class="code-title">js/lesson-5.js</p><pre><code>// ---------- 7. Стрілочні функції як колбеки (завдання 1, 6, 9) ----------
+
+/*
+  Завдання 1. Стрілочна функція як callback
+  Створіть функцію processNumber(), яка приймає число та функцію зворотного виклику.
+  Викличте processNumber(), передавши стрілочну функцію, яка множить отримане число на 5.
+  Виведіть результат у консоль.
+*/
+const processNumber = (number, callback) =&gt; callback(number);
+
+function arrowCbTask1() {
+  console.log(processNumber(4, (n) =&gt; n * 5));
+  console.log(processNumber(11, (n) =&gt; n * 5));
+}
+
+/*
+  Завдання 6. Отримання значення з поля введення
+  Створіть HTML-сторінку з текстовим полем input та кнопкою. За допомогою addEventListener()
+  додайте обробник події введення тексту (input). Використайте стрілочну функцію як callback,
+  щоб отримувати та виводити поточне значення поля введення.
+*/
+function arrowCbTask6() {
+  const input = document.getElementById(&quot;liveInput&quot;);
+  const output = document.getElementById(&quot;liveOutput&quot;);
+  const button = document.getElementById(&quot;liveBtn&quot;);
+
+  input.addEventListener(&quot;input&quot;, (e) =&gt; {
+    output.textContent = e.target.value;
+    console.log(`Поточне значення: ${e.target.value}`);
+  });
+
+  button.addEventListener(&quot;click&quot;, () =&gt; {
+    console.log(`Натиснуто кнопку, в полі: ${input.value}`);
+  });
+}
+
+/*
+  Завдання 9. Використання стрілочної функції з Promise
+  Створіть об&#x27;єкт Promise, який повертає повідомлення &quot;Дані успішно завантажено&quot;.
+  За допомогою методу .then() та стрілочної функції отримайте результат виконання Promise
+  і виведіть його в консоль. Додайте обробку помилки за допомогою .catch().
+*/
+function arrowCbTask9() {
+  const loadData = new Promise((resolve, reject) =&gt; {
+    const ok = true;
+    setTimeout(() =&gt; {
+      if (ok) {
+        resolve(&quot;Дані успішно завантажено&quot;);
+      } else {
+        reject(&quot;Помилка завантаження&quot;);
+      }
+    }, 1000);
+  });
+
+  loadData
+    .then((message) =&gt; console.log(message))
+    .catch((error) =&gt; console.log(error));
+}</code></pre><p>Завдання 6 працює на сторінці: поле введення під кнопками, значення виводиться на сторінку і в консоль.</p><p class="code-title">Результат у Console</p><pre class="console">20
+55
+
+
+(через 1 секунду)
+Дані успішно завантажено</pre></article><article class="part" id="l5s8"><h2>Завдання №1. Перебираючі методи масиву (завдання 1, 5, 8)</h2><p class="code-title">js/lesson-5.js</p><pre><code>// ---------- 8. Перебираючі методи масиву (завдання 1, 5, 8) ----------
+
+/*
+  Завдання 1. Перебір масиву за допомогою forEach()
+  Створіть масив об&#x27;єктів students, кожен із яких містить властивості name, age, group.
+  Використовуючи метод forEach() та стрілочну функцію, виведіть інформацію про кожного
+  студента в консоль.
+*/
+function iterTask1() {
+  const students = [
+    { name: &quot;Дмитро&quot;, age: 20, group: &quot;ІМ-41&quot; },
+    { name: &quot;Анна&quot;, age: 19, group: &quot;ІМ-41&quot; },
+    { name: &quot;Максим&quot;, age: 21, group: &quot;ІМ-42&quot; },
+  ];
+  students.forEach((s) =&gt; console.log(`${s.name}, ${s.age} років, група ${s.group}`));
+}
+
+/*
+  Завдання 5. Пошук індексу елемента за допомогою findIndex()
+  Створіть масив об&#x27;єктів товарів із властивостями id, name, price. Використовуючи метод
+  findIndex(), знайдіть індекс товару з визначеним ідентифікатором. Виведіть індекс у консоль.
+  Якщо товар не знайдено, виведіть повідомлення.
+*/
+function iterTask5() {
+  const products = [
+    { id: 10, name: &quot;Ноутбук&quot;, price: 32000 },
+    { id: 20, name: &quot;Планшет&quot;, price: 14000 },
+    { id: 30, name: &quot;Телефон&quot;, price: 18000 },
+  ];
+
+  const findById = (id) =&gt; {
+    const index = products.findIndex((p) =&gt; p.id === id);
+    if (index === -1) {
+      console.log(`Товар з id ${id} не знайдено`);
+    } else {
+      console.log(`Товар з id ${id} має індекс ${index}`);
+    }
+  };
+
+  findById(20);
+  findById(50);
+}
+
+/*
+  Завдання 8. Обчислення суми за допомогою reduce()
+  Створіть масив об&#x27;єктів products, кожен із яких містить властивості name, price, quantity.
+  Використовуючи метод reduce(), обчисліть загальну вартість усіх товарів на складі.
+  Результат виведіть у консоль.
+*/
+function iterTask8() {
+  const products = [
+    { name: &quot;Зошит&quot;, price: 35, quantity: 120 },
+    { name: &quot;Ручка&quot;, price: 15, quantity: 300 },
+    { name: &quot;Олівець&quot;, price: 10, quantity: 250 },
+  ];
+  const total = products.reduce((sum, p) =&gt; sum + p.price * p.quantity, 0);
+  console.log(`Загальна вартість товарів на складі: ${total} грн`);
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">Дмитро, 20 років, група ІМ-41
+Анна, 19 років, група ІМ-41
+Максим, 21 років, група ІМ-42
+
+
+Товар з id 20 має індекс 1
+Товар з id 50 не знайдено
+
+
+Загальна вартість товарів на складі: 11200 грн</pre></article><article class="part" id="l5s9"><h2>Завдання №2</h2><p class="code-title">js/lesson-5.js</p><pre><code>function practice2() {
+  // 1. Створити об&#x27;єкт book із властивостями title, author, year, price. Вивести значення всіх властивостей у консоль.
+  // 2. Додати до об&#x27;єкта метод, який формує та повертає інформаційний рядок про книгу.
+  const book = {
+    title: &quot;Кобзар&quot;,
+    author: &quot;Тарас Шевченко&quot;,
+    year: 1840,
+    price: 320,
+    getInfo() {
+      return `&quot;${this.title}&quot;, ${this.author}, ${this.year} р., ${this.price} грн`;
+    },
+  };
+  for (const key in book) {
+    if (typeof book[key] !== &quot;function&quot;) console.log(`${key}: ${book[key]}`);
+  }
+  console.log(book.getInfo());
+
+  // 3. Створити масив із п&#x27;яти об&#x27;єктів student, кожен з яких містить ім&#x27;я, вік та середній бал.
+  const students = [
+    { name: &quot;Дмитро&quot;, age: 20, avg: 88 },
+    { name: &quot;Анна&quot;, age: 19, avg: 95 },
+    { name: &quot;Максим&quot;, age: 21, avg: 74 },
+    { name: &quot;Ірина&quot;, age: 20, avg: 81 },
+    { name: &quot;Олег&quot;, age: 22, avg: 67 },
+  ];
+
+  // 4. Використати деструктуризацію для отримання імені та середнього бала студента.
+  const { name, avg } = students[1];
+  console.log(`${name}: ${avg}`);
+
+  // 5. Створити функцію, яка приймає два числа та callback-функцію для виконання арифметичної операції.
+  function operate(a, b, callback) {
+    return callback(a, b);
+  }
+  console.log(operate(8, 2, (a, b) =&gt; a + b));
+  console.log(operate(8, 2, (a, b) =&gt; a / b));
+
+  // 6. Переписати звичайну функцію обчислення добутку двох чисел у вигляді стрілочної функції.
+  function multiply(a, b) {
+    return a * b;
+  }
+  const multiplyArrow = (a, b) =&gt; a * b;
+  console.log(multiply(6, 7), multiplyArrow(6, 7));
+
+  // 7. За допомогою forEach() вивести імена всіх студентів із масиву.
+  students.forEach((s) =&gt; console.log(s.name));
+
+  // 8. За допомогою map() створити новий масив, який містить лише імена студентів.
+  const names = students.map((s) =&gt; s.name);
+  console.log(names);
+
+  // 9. За допомогою filter() відібрати студентів, середній бал яких більший за 80.
+  console.log(students.filter((s) =&gt; s.avg &gt; 80));
+
+  // 10. За допомогою find() знайти студента за заданим ім&#x27;ям.
+  console.log(students.find((s) =&gt; s.name === &quot;Ірина&quot;));
+
+  // 11. За допомогою some() перевірити, чи є в масиві студент із середнім балом 100.
+  console.log(`Є студент зі 100 балами: ${students.some((s) =&gt; s.avg === 100)}`);
+
+  // 12. За допомогою every() перевірити, чи всі студенти мають середній бал не нижче 60.
+  console.log(`Усі мають не нижче 60: ${students.every((s) =&gt; s.avg &gt;= 60)}`);
+}</code></pre><p class="code-title">Результат у Console</p><pre class="console">title: Кобзар
+author: Тарас Шевченко
+year: 1840
+price: 320
+&quot;Кобзар&quot;, Тарас Шевченко, 1840 р., 320 грн
+Анна: 95
+10
+4
+42 42
+Дмитро
+Анна
+Максим
+Ірина
+Олег
+[ &#x27;Дмитро&#x27;, &#x27;Анна&#x27;, &#x27;Максим&#x27;, &#x27;Ірина&#x27;, &#x27;Олег&#x27; ]
+[
+  { name: &#x27;Дмитро&#x27;, age: 20, avg: 88 },
+  { name: &#x27;Анна&#x27;, age: 19, avg: 95 },
+  { name: &#x27;Ірина&#x27;, age: 20, avg: 81 }
+]
+{ name: &#x27;Ірина&#x27;, age: 20, avg: 81 }
+Є студент зі 100 балами: false
+Усі мають не нижче 60: true</pre></article><article class="part" id="l5s10"><h2>Сторінка із завданнями</h2><figure><img src="img/js-index.png" alt="index.html репозиторію з завданнями"><figcaption>index.html репозиторію з завданнями</figcaption></figure></article><article class="part" id="l5s11"><h2>Висновки</h2><p>У роботі я навчився створювати об'єкти, звертатися до властивостей через крапку і квадратні дужки, використовувати Object.keys, Object.assign, деструктуризацію з перейменуванням і значеннями за замовчуванням. Попрацював з callback-функціями, setTimeout, Promise, стрілочними функціями і зрозумів, що стрілочна функція не має свого this. Використав forEach, findIndex, reduce та інші перебираючі методи масиву.</p></article></div></section>
+  </main>
+
+  <footer class="bottom">
+    <p>Меринов Дмитро, ІМ-41, КПІ ім. Ігоря Сікорського, 2026</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
